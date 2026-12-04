@@ -5610,7 +5610,7 @@
       "days_on_market": 67,
       "first_seen_date": "2026-11-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3db4db39a997ae4950584a643691ef12-p_e.jpg"
@@ -5666,9 +5666,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 42,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -5784,9 +5784,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 22,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6015,10 +6015,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 49,
+      "days_on_market": 57,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1ba77a3dd4a88de2604162880f0d2e1f-p_e.jpg"
@@ -6263,9 +6263,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 48,
+      "days_on_market": 50,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6494,9 +6494,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6823,9 +6823,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 28,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6850,9 +6850,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 15,
+      "days_on_market": 17,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6913,6 +6913,33 @@
         "https://photos.zillowstatic.com/fp/2f8694dabf21f67346b7b6e6731a7a86-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10627-Mission-Lakes-Ave-Las-Vegas-NV-89134/6909993_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6941539",
+      "address": "2440 Sunup Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "TOWNHOUSE",
+      "rent": 313000,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1179,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/fc0f518c1f664a3fc444c0669316b0ca-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2440-Sunup-Dr-Las-Vegas-NV-89134/6941539_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -7279,9 +7306,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 59,
+      "days_on_market": 61,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -7333,9 +7360,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 15,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -7618,9 +7645,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 66,
+      "days_on_market": 69,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -7722,9 +7749,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 76,
+      "days_on_market": 78,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -7811,7 +7838,7 @@
       "days_on_market": 20,
       "first_seen_date": "2026-11-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1856e6ec9c8b8a122964eca47f2a480b-p_e.jpg"
@@ -7865,7 +7892,7 @@
       "days_on_market": 0,
       "first_seen_date": "2026-09-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/21f3d690d217ce4af43eba05a48fab29-p_e.jpg"
@@ -8182,9 +8209,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 82,
+      "days_on_market": 84,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8325,7 +8352,7 @@
       "days_on_market": 42,
       "first_seen_date": "2026-10-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5e88867a670dfc101d42f7f7fe32ee59-p_e.jpg"
@@ -8349,9 +8376,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8381,9 +8408,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 25,
+      "days_on_market": 28,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8564,10 +8591,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 70,
+      "days_on_market": 100,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-11-04",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/78880f23a7d05f14dabcfeadbab0bf62-p_e.jpg"
@@ -8591,9 +8618,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 5,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8677,9 +8704,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 34,
+      "days_on_market": 36,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8867,6 +8894,42 @@
         "https://photos.zillowstatic.com/fp/6ac795817b6f9cb7918802b3f7771ec5-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/7916-Canoe-Ln-Las-Vegas-NV-89145/6974433_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6942798",
+      "address": "2529 Highvale Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 365000,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 375000
+        },
+        {
+          "date": "2026-10-07",
+          "rent": 400000
+        }
+      ],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1188,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 65,
+      "first_seen_date": "2026-10-01",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/adb612bdca4db2fcf112c600ba902cb3-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2529-Highvale-Dr-Las-Vegas-NV-89134/6942798_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -9188,9 +9251,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 32,
+      "days_on_market": 34,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9296,10 +9359,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 24,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/9c5057a31efdab7be0a4e04c0919930e-p_e.jpg"
@@ -9353,7 +9416,7 @@
       "days_on_market": 20,
       "first_seen_date": "2026-11-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/9332be5ed49c424f792a332f2507f80a-p_e.jpg"
@@ -9402,9 +9465,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 18,
+      "days_on_market": 20,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9465,47 +9528,15 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 50,
+      "days_on_market": 52,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2e6690a830df44a3aab7178365ddb086-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2517-Desert-Sands-Dr-Las-Vegas-NV-89134/6941699_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6942798",
-      "address": "2529 Highvale Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 375000,
-      "rent_history": [
-        {
-          "date": "2026-10-07",
-          "rent": 400000
-        }
-      ],
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "sqft": 1188,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 59,
-      "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/adb612bdca4db2fcf112c600ba902cb3-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2529-Highvale-Dr-Las-Vegas-NV-89134/6942798_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -9645,7 +9676,7 @@
       "days_on_market": 26,
       "first_seen_date": "2026-11-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3895c2b3d86a14f8074c30793c9b9cd5-p_e.jpg"
@@ -9718,6 +9749,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "6973444",
+      "address": "8021 Tulum Ct, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 379900,
+      "rent_history": [
+        {
+          "date": "2026-09-22",
+          "rent": 419900
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1567,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 95,
+      "first_seen_date": "2026-08-31",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/3bf72c7835e09ec9b9334d661d0889b2-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/8021-Tulum-Ct-Las-Vegas-NV-89145/6973444_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6975816",
       "address": "1040 Neil Armstrong Cir, Las Vegas, NV 89145",
       "zipcode": "89145",
@@ -9741,9 +9804,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 85,
+      "days_on_market": 87,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9867,9 +9930,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 11,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9961,6 +10024,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "6943063",
+      "address": "9448 January Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "TOWNHOUSE",
+      "rent": 380000,
+      "rent_history": [
+        {
+          "date": "2026-08-19",
+          "rent": 400000
+        }
+      ],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1220,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 2,
+      "first_seen_date": "2026-08-13",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/1516da0be078f1c8df5a52fe2126b903-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9448-January-Dr-Las-Vegas-NV-89134/6943063_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "80182067",
       "address": "11489 Belmont Lake Dr Unit 102, Summerlin, NV 89135",
       "zipcode": "89135",
@@ -10016,6 +10111,33 @@
         "https://photos.zillowstatic.com/fp/0c1970d5e959b3068a173e30525ee207-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/7020-English-Mist-Cir-Las-Vegas-NV-89128/6963881_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6941203",
+      "address": "8845 Evening Star Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 384900,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1384,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/480799cb8f36f4903bc72d99f146bd7a-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/8845-Evening-Star-Dr-Las-Vegas-NV-89134/6941203_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -10097,9 +10219,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 32,
+      "days_on_market": 34,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10187,6 +10309,38 @@
         "https://photos.zillowstatic.com/fp/d2b2f04ce40a978d652ce9ca7bbde7b2-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/8900-Marble-Dr-Las-Vegas-NV-89134/6940814_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6967668",
+      "address": "910 Calico Hills Ct, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 385000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 390000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 1450,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 20,
+      "first_seen_date": "2026-11-16",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/4622dbf8c2f0e6afa7f8dafd1edb8d66-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/910-Calico-Hills-Ct-Las-Vegas-NV-89128/6967668_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -10593,7 +10747,7 @@
       "days_on_market": 90,
       "first_seen_date": "2026-09-04",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/93a9058d06f8d47877a256c8003c84c6-p_e.jpg"
@@ -10617,9 +10771,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10721,33 +10875,6 @@
         "https://photos.zillowstatic.com/fp/d45d40da3372e75d61cebcef21c6e2bb-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/905-Zola-Cir-Las-Vegas-NV-89145/6976845_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6967668",
-      "address": "910 Calico Hills Ct, Las Vegas, NV 89128",
-      "zipcode": "89128",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 390000,
-      "rent_history": [],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 1450,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 17,
-      "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/4622dbf8c2f0e6afa7f8dafd1edb8d66-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/910-Calico-Hills-Ct-Las-Vegas-NV-89128/6967668_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -11007,7 +11134,7 @@
       "days_on_market": 88,
       "first_seen_date": "2026-09-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d3a6bb8d632b532457546f6ba87847e5-p_e.jpg"
@@ -11036,9 +11163,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 53,
+      "days_on_market": 56,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -11230,10 +11357,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 23,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5c3969d793d7536788dd7ee470ca249a-p_e.jpg"
@@ -11645,15 +11772,55 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 50,
+      "days_on_market": 52,
       "first_seen_date": "2026-10-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d104cd112f5ce3d2ac786290ee1d9d03-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2240-Chapman-Hill-Dr-Las-Vegas-NV-89128/6949485_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6939394",
+      "address": "2512 Vista Mar Dr, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 399900,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 429900
+        },
+        {
+          "date": "2026-11-04",
+          "rent": 439200
+        },
+        {
+          "date": "2026-09-16",
+          "rent": 444600
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 2042,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 180,
+      "first_seen_date": "2026-07-16",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/180aa19e3a26275ebfc03b137b03b223-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2512-Vista-Mar-Dr-Las-Vegas-NV-89128/6939394_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -12064,9 +12231,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 7,
       "first_seen_date": "2026-11-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12104,9 +12271,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 132,
+      "days_on_market": 135,
       "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12326,9 +12493,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12367,6 +12534,38 @@
         "https://photos.zillowstatic.com/fp/b68f4b9d383f2a41434c7c316d65e74e-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2625-Lotus-Hill-Dr-Las-Vegas-NV-89134/6942652_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6971889",
+      "address": "513 Hidden Ct, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 400000,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 420000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1698,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 133,
+      "first_seen_date": "2026-07-25",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/60f0a9c560771bf6ae966f8829d77d06-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/513-Hidden-Ct-Las-Vegas-NV-89145/6971889_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -12424,7 +12623,7 @@
       "days_on_market": 88,
       "first_seen_date": "2026-09-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/83fe2fb52ff2da23198aa574073fa4b4-p_e.jpg"
@@ -12462,33 +12661,6 @@
         "https://photos.zillowstatic.com/fp/51b8fa2d97cffffe0e0b56132efd1469-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/9212-Cascade-Hills-Dr-Las-Vegas-NV-89134/6939840_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6943063",
-      "address": "9448 January Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "TOWNHOUSE",
-      "rent": 400000,
-      "rent_history": [],
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "sqft": 1220,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 6,
-      "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-08-19",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/1516da0be078f1c8df5a52fe2126b903-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/9448-January-Dr-Las-Vegas-NV-89134/6943063_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -12912,10 +13084,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 50,
+      "days_on_market": 59,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d7888599f66874eb37712e0a549c00d4-p_e.jpg"
@@ -12942,12 +13114,39 @@
       "days_on_market": 0,
       "first_seen_date": "2026-12-02",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0fdd7ad23a5b789434ab1d318fc479b0-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/9224-Quail-Ridge-Dr-Las-Vegas-NV-89134/6939700_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6970231",
+      "address": "9101 Kinross Ave, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "TOWNHOUSE",
+      "rent": 414900,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1613,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 3,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/86bfd12ceae3d82074430b807faeb7e5-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9101-Kinross-Ave-Las-Vegas-NV-89145/6970231_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -13160,6 +13359,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "6972895",
+      "address": "205 Tighe Way, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 415000,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1827,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/9406a820043e0d8efda5ac6f302f9448-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/205-Tighe-Way-Las-Vegas-NV-89145/6972895_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6946933",
       "address": "2400 Sunup Dr, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -13182,7 +13408,7 @@
       "days_on_market": 4,
       "first_seen_date": "2026-08-31",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/afb36e2509bfd59229caab997aee817c-p_e.jpg"
@@ -13269,6 +13495,38 @@
         "https://photos.zillowstatic.com/fp/f367f1e8229dc58a4881e037718abb1c-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/7209-Indian-Path-Cir-Las-Vegas-NV-89128/6952350_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6974429",
+      "address": "7900 Canoe Ln, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 415000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 425000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1903,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 21,
+      "first_seen_date": "2026-11-13",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/c249b97359e89545a1953de6276378ab-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/7900-Canoe-Ln-Las-Vegas-NV-89145/6974429_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -13387,9 +13645,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 47,
+      "days_on_market": 49,
       "first_seen_date": "2026-10-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13568,9 +13826,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 45,
+      "days_on_market": 48,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13753,33 +14011,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6973444",
-      "address": "8021 Tulum Ct, Las Vegas, NV 89145",
-      "zipcode": "89145",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 419900,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1567,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 22,
-      "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-09-22",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/3bf72c7835e09ec9b9334d661d0889b2-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/8021-Tulum-Ct-Las-Vegas-NV-89145/6973444_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6974424",
       "address": "7812 Canoe Ln, Las Vegas, NV 89145",
       "zipcode": "89145",
@@ -13827,9 +14058,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13854,9 +14085,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 58,
+      "days_on_market": 60,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13917,33 +14148,6 @@
         "https://photos.zillowstatic.com/fp/4b1a9459cfec315f6b34524658cd98de-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2308-Chatfield-Dr-Las-Vegas-NV-89128/6949498_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6971889",
-      "address": "513 Hidden Ct, Las Vegas, NV 89145",
-      "zipcode": "89145",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 420000,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "sqft": 1698,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 127,
-      "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/60f0a9c560771bf6ae966f8829d77d06-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/513-Hidden-Ct-Las-Vegas-NV-89145/6971889_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -14119,9 +14323,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 176,
+      "days_on_market": 178,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14318,9 +14522,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 109,
+      "days_on_market": 112,
       "first_seen_date": "2026-07-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14512,42 +14716,15 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 101,
+      "days_on_market": 103,
       "first_seen_date": "2026-08-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/7a32ddd0192c4ff248380771ab3713de-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/713-Vincent-Way-Las-Vegas-NV-89145/6976480_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6974429",
-      "address": "7900 Canoe Ln, Las Vegas, NV 89145",
-      "zipcode": "89145",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 425000,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "sqft": 1903,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 19,
-      "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/c249b97359e89545a1953de6276378ab-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/7900-Canoe-Ln-Las-Vegas-NV-89145/6974429_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -14634,9 +14811,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 61,
+      "days_on_market": 63,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14673,7 +14850,7 @@
       "days_on_market": 24,
       "first_seen_date": "2026-09-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b4323f13773a335f2c5d061a0e3f7ed5-p_e.jpg"
@@ -14792,42 +14969,6 @@
         "https://photos.zillowstatic.com/fp/c4e2bc7af1964489da42d969e03a692a-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10725-Windledge-Ave-Las-Vegas-NV-89134/6909108_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6939394",
-      "address": "2512 Vista Mar Dr, Las Vegas, NV 89128",
-      "zipcode": "89128",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 429900,
-      "rent_history": [
-        {
-          "date": "2026-11-04",
-          "rent": 439200
-        },
-        {
-          "date": "2026-09-16",
-          "rent": 444600
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 2042,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 178,
-      "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/180aa19e3a26275ebfc03b137b03b223-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2512-Vista-Mar-Dr-Las-Vegas-NV-89128/6939394_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -15131,10 +15272,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 57,
+      "days_on_market": 65,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/392af73f15229725f38377621b295752-p_e.jpg"
@@ -15517,7 +15658,7 @@
       "days_on_market": 48,
       "first_seen_date": "2026-10-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0b67b1fd0fd2af7eb6658fbd0cd44995-p_e.jpg"
@@ -15703,6 +15844,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "6971493",
+      "address": "8348 Granite Peak Ct, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 439000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 449000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 1924,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 36,
+      "first_seen_date": "2026-10-31",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/3b188986b76ffb0779c127e4b1b32177-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/8348-Granite-Peak-Ct-Las-Vegas-NV-89145/6971493_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6944945",
       "address": "9832 Lenox Crest Pl, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -15876,9 +16049,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 66,
+      "days_on_market": 68,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15998,6 +16171,46 @@
         "https://photos.zillowstatic.com/fp/2c04ae0645d8cb352d610ddff7f67446-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/9332-Fresh-Spring-Dr-Las-Vegas-NV-89134/6942994_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6912136",
+      "address": "1008 Windhook St, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 444000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 450000
+        },
+        {
+          "date": "2026-11-10",
+          "rent": 460000
+        },
+        {
+          "date": "2026-10-13",
+          "rent": 470000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 1671,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 56,
+      "first_seen_date": "2026-10-10",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/5477029f2cda848525fdaa408c9814aa-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/1008-Windhook-St-Las-Vegas-NV-89144/6912136_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -16220,9 +16433,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 25,
+      "days_on_market": 27,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -16376,7 +16589,7 @@
       "days_on_market": 53,
       "first_seen_date": "2026-10-10",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2235ae90395e7594458761c06a34fbe2-p_e.jpg"
@@ -16436,33 +16649,6 @@
         "https://photos.zillowstatic.com/fp/e427dfae3fdae344757c8f5d4db4901f-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/321-Lakehurst-Rd-Las-Vegas-NV-89145/6975218_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6971493",
-      "address": "8348 Granite Peak Ct, Las Vegas, NV 89145",
-      "zipcode": "89145",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 449000,
-      "rent_history": [],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 1924,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 34,
-      "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/3b188986b76ffb0779c127e4b1b32177-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/8348-Granite-Peak-Ct-Las-Vegas-NV-89145/6971493_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -16567,9 +16753,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 11,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -16594,9 +16780,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 13,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -16742,42 +16928,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6912136",
-      "address": "1008 Windhook St, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 450000,
-      "rent_history": [
-        {
-          "date": "2026-11-10",
-          "rent": 460000
-        },
-        {
-          "date": "2026-10-13",
-          "rent": 470000
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 1671,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 54,
-      "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/5477029f2cda848525fdaa408c9814aa-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/1008-Windhook-St-Las-Vegas-NV-89144/6912136_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6908355",
       "address": "11013 McKendrec Ct, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -16908,9 +17058,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 6,
+      "days_on_market": 8,
       "first_seen_date": "2026-08-01",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17057,9 +17207,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17093,10 +17243,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 26,
       "first_seen_date": "2026-11-10",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/68cf313caba3390441b4f2074f9cbd49-p_e.jpg"
@@ -17125,9 +17275,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 42,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17414,9 +17564,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 28,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17545,6 +17695,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "6944546",
+      "address": "9821 Ridge Creek Pl, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 455000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1149,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 13,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/0c6c9a70d5bba17c5a4a5ea08c409934-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9821-Ridge-Creek-Pl-Las-Vegas-NV-89134/6944546_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "7150471",
       "address": "10191 Bentley Oaks Ave, Las Vegas, NV 89135",
       "zipcode": "89135",
@@ -17653,12 +17830,39 @@
       "days_on_market": 82,
       "first_seen_date": "2026-09-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a898154a6fe976323719ed586518b81b-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2880-Reef-Bay-Ln-Las-Vegas-NV-89128/6938890_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6974361",
+      "address": "729 Sam Jonas Dr, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 459000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1620,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/bc15c16c971d05433eb5adee49ffa367-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/729-Sam-Jonas-Dr-Las-Vegas-NV-89145/6974361_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -17749,9 +17953,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 43,
+      "days_on_market": 46,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18080,10 +18284,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 48,
+      "days_on_market": 92,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-10-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8b368a944ed2e6e3a9c43ecec2b6161f-p_e.jpg"
@@ -18240,9 +18444,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 9,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18280,41 +18484,18 @@
       "source": "zillow"
     },
     {
-      "zpid": "6943998",
-      "address": "2333 Jasmine Garden Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 462000,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1638,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 70,
-      "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-08-07",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/364872a4c2cfcb187e93caa1d489f371-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2333-Jasmine-Garden-Dr-Las-Vegas-NV-89134/6943998_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6915614",
       "address": "10709 Moon Flower Arbor Pl, Las Vegas, NV 89144",
       "zipcode": "89144",
       "city": "Las Vegas",
       "state": "NV",
       "home_type": "HOUSE",
-      "rent": 462350,
+      "rent": 461500,
       "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 462350
+        },
         {
           "date": "2026-11-28",
           "rent": 462400
@@ -18386,15 +18567,42 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 235,
+      "days_on_market": 0,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0e420e348844ad9edc06a55cc9b2b456-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10709-Moon-Flower-Arbor-Pl-Las-Vegas-NV-89144/6915614_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6943998",
+      "address": "2333 Jasmine Garden Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 462000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1638,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 70,
+      "first_seen_date": "2026-08-07",
+      "last_confirmed_date": "2026-08-07",
+      "available": false,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/364872a4c2cfcb187e93caa1d489f371-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2333-Jasmine-Garden-Dr-Las-Vegas-NV-89134/6943998_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -18583,9 +18791,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 56,
+      "days_on_market": 58,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19171,9 +19379,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 73,
+      "days_on_market": 75,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19585,9 +19793,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 6,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -20086,9 +20294,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 87,
+      "days_on_market": 89,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -20420,9 +20628,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21083,9 +21291,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21118,7 +21326,7 @@
       "days_on_market": 32,
       "first_seen_date": "2026-08-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b9ec75bf4d0a33fbf9b997ff41f652af-p_e.jpg"
@@ -21168,6 +21376,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "6912967",
+      "address": "10800 Armitage Ave, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 494900,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 499900
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1522,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 27,
+      "first_seen_date": "2026-11-07",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/2d555d844de5881b57fdaeef9c8b1d93-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10800-Armitage-Ave-Las-Vegas-NV-89144/6912967_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6943356",
       "address": "2805 Bent Tree Ct, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -21187,15 +21427,59 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 63,
+      "days_on_market": 65,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1cbf520b02aac9f0165125e7a99d37da-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2805-Bent-Tree-Ct-Las-Vegas-NV-89134/6943356_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6907471",
+      "address": "10344 Villa Ridge Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 495000,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 500000
+        },
+        {
+          "date": "2026-10-10",
+          "rent": 515000
+        },
+        {
+          "date": "2026-09-28",
+          "rent": 525000
+        },
+        {
+          "date": "2026-09-01",
+          "rent": 550000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 2192,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 2,
+      "first_seen_date": "2026-07-31",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/06214a8b201c5c6f59df5e4b6e687c01-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10344-Villa-Ridge-Dr-Las-Vegas-NV-89134/6907471_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -21223,9 +21507,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 66,
+      "days_on_market": 68,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21903,33 +22187,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6912967",
-      "address": "10800 Armitage Ave, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 499900,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1522,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 25,
-      "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/2d555d844de5881b57fdaeef9c8b1d93-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/10800-Armitage-Ave-Las-Vegas-NV-89144/6912967_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "53364308",
       "address": "11108 Desert Dove Ave, Las Vegas, NV 89144",
       "zipcode": "89144",
@@ -22070,6 +22327,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "53374535",
+      "address": "4639 Denaro Dr, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 499900,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1621,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 66,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/cfce188cffbb9ecf61a65272d19a9fe7-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/4639-Denaro-Dr-Las-Vegas-NV-89135/53374535_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6976738",
       "address": "816 Antigua St, Las Vegas, NV 89145",
       "zipcode": "89145",
@@ -22125,10 +22409,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 75,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/386a3aea00ee91ad50c1db4b3317a2e8-p_e.jpg"
@@ -22213,9 +22497,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 155,
+      "days_on_market": 157,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22397,9 +22681,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 42,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22518,46 +22802,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6907471",
-      "address": "10344 Villa Ridge Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 500000,
-      "rent_history": [
-        {
-          "date": "2026-10-10",
-          "rent": 515000
-        },
-        {
-          "date": "2026-09-28",
-          "rent": 525000
-        },
-        {
-          "date": "2026-09-01",
-          "rent": 550000
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "sqft": 2192,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 120,
-      "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/06214a8b201c5c6f59df5e4b6e687c01-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/10344-Villa-Ridge-Dr-Las-Vegas-NV-89134/6907471_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6909075",
       "address": "2011 Capestone St, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -22658,9 +22902,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22712,9 +22956,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 68,
+      "days_on_market": 70,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22776,9 +23020,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 44,
       "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23136,9 +23380,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23168,9 +23412,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 89,
+      "days_on_market": 91,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -24286,9 +24530,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 44,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -24580,9 +24824,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -24747,6 +24991,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "7150694",
+      "address": "10230 Wood Work Ln, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 529900,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1494,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 3,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/b01daa37e77cb56d6a1e71501786e702-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10230-Wood-Work-Ln-Las-Vegas-NV-89135/7150694_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6907997",
       "address": "2705 Byron Dr, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -24805,7 +25076,7 @@
       "days_on_market": 49,
       "first_seen_date": "2026-10-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://maps.googleapis.com/maps/api/staticmap?mobile=false&sensor=true&maptype=satellite&size=575x242&zoom=17&center=36.1771125793457,-115.26680755615234&key=AIzaSyBWYJWCA8FNMQvSe_k3LKfDGJaEgdKwsco&signature=ptwWkftydJfxvAjf4492E5T8f8Q="
@@ -25119,9 +25390,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 24,
+      "days_on_market": 26,
       "first_seen_date": "2026-11-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -25227,10 +25498,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 119,
+      "days_on_market": 125,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/66ec3f770d7b0fcbd7a5bdb97e940401-p_e.jpg"
@@ -25313,9 +25584,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 113,
+      "days_on_market": 115,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -25343,7 +25614,7 @@
       "days_on_market": 6,
       "first_seen_date": "2026-11-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b228930992217ceac6b56d99c630071f-p_e.jpg"
@@ -25494,9 +25765,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 74,
+      "days_on_market": 76,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -25945,9 +26216,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 6,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26008,6 +26279,33 @@
         "https://photos.zillowstatic.com/fp/378c336d733b054ed62f73ee4a5a7943-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/1459-Song-Lark-Ln-Las-Vegas-Valley-NV-89138/464286026_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6938673",
+      "address": "2856 Cape Verde Ln, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 549900,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1857,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/117db9fff7d8bed2cd598a35f72930fd-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2856-Cape-Verde-Ln-Las-Vegas-NV-89128/6938673_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -26112,10 +26410,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 27,
+      "days_on_market": 48,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-11-13",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2053919c296af9c686c23c84359bfc29-p_e.jpg"
@@ -26237,9 +26535,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26693,9 +26991,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 57,
+      "days_on_market": 59,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26871,66 +27169,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6938837",
-      "address": "7641 Tortola Bay Ln, Las Vegas, NV 89128",
-      "zipcode": "89128",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 554888,
-      "rent_history": [
-        {
-          "date": "2026-11-19",
-          "rent": 557388
-        },
-        {
-          "date": "2026-11-16",
-          "rent": 559888
-        },
-        {
-          "date": "2026-11-10",
-          "rent": 562388
-        },
-        {
-          "date": "2026-10-28",
-          "rent": 579888
-        },
-        {
-          "date": "2026-10-22",
-          "rent": 584986
-        },
-        {
-          "date": "2026-09-16",
-          "rent": 599986
-        },
-        {
-          "date": "2026-07-25",
-          "rent": 529818
-        },
-        {
-          "date": "2026-07-19",
-          "rent": 479777
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1950,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 7,
-      "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/992fdc3917cf7ebb16d09ab739944c59-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/7641-Tortola-Bay-Ln-Las-Vegas-NV-89128/6938837_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6908035",
       "address": "10216 Button Willow Dr, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -27008,9 +27246,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 77,
+      "days_on_market": 79,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27092,7 +27330,7 @@
       "days_on_market": 214,
       "first_seen_date": "2026-11-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/cd9de11e1d9e24566f9c8be559fa7e90-p_e.jpg"
@@ -27220,6 +27458,70 @@
       "source": "zillow"
     },
     {
+      "zpid": "6938837",
+      "address": "7641 Tortola Bay Ln, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 559500,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 554888
+        },
+        {
+          "date": "2026-11-19",
+          "rent": 557388
+        },
+        {
+          "date": "2026-11-16",
+          "rent": 559888
+        },
+        {
+          "date": "2026-11-10",
+          "rent": 562388
+        },
+        {
+          "date": "2026-10-28",
+          "rent": 579888
+        },
+        {
+          "date": "2026-10-22",
+          "rent": 584986
+        },
+        {
+          "date": "2026-09-16",
+          "rent": 599986
+        },
+        {
+          "date": "2026-07-25",
+          "rent": 529818
+        },
+        {
+          "date": "2026-07-19",
+          "rent": 479777
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1950,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 10,
+      "first_seen_date": "2026-07-16",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/992fdc3917cf7ebb16d09ab739944c59-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/7641-Tortola-Bay-Ln-Las-Vegas-NV-89128/6938837_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "7151252",
       "address": "10255 Songsparrow Ct, Las Vegas, NV 89135",
       "zipcode": "89135",
@@ -27329,10 +27631,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 73,
+      "days_on_market": 79,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0445bed08987eb224379f1f8844f9d7b-p_e.jpg"
@@ -27361,9 +27663,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 86,
+      "days_on_market": 89,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27551,10 +27853,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 27,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-11-16",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/64e7ae370227507210499b13916c71f2-p_e.jpg"
@@ -27578,10 +27880,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 17,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0a733baa085ae70ee6bf79e86b4b4ad0-p_e.jpg"
@@ -27735,10 +28037,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 15,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-11-19",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b97f5425224802ac3c5901bae37a78fd-p_e.jpg"
@@ -27875,10 +28177,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 10,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1f53ceb6cbd31e07fb241c20b82570b9-p_e.jpg"
@@ -28004,7 +28306,7 @@
       "days_on_market": 49,
       "first_seen_date": "2026-08-31",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/042a74ed195f4f754db7ff546a7a2803-p_e.jpg"
@@ -28095,9 +28397,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 110,
+      "days_on_market": 112,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -28289,10 +28591,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 25,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-11-13",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c2d1d14bcade8468e4542e9f6e48a949-p_e.jpg"
@@ -28357,6 +28659,42 @@
         "https://photos.zillowstatic.com/fp/7e34140f441e4b25fc5f8d721d9d3ffc-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/8636-Stone-Harbor-Ave-Las-Vegas-NV-89145/6970509_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6942753",
+      "address": "9728 Ann Arbor Ln, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 575000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 589900
+        },
+        {
+          "date": "2026-11-16",
+          "rent": 599900
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1899,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 34,
+      "first_seen_date": "2026-10-31",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/5f69d63280dc996bd218ae3e21c9cd80-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9728-Ann-Arbor-Ln-Las-Vegas-NV-89134/6942753_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -28510,9 +28848,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 43,
       "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -28537,15 +28875,51 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 94,
+      "days_on_market": 100,
       "first_seen_date": "2026-08-28",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c2f17b57d8634af6382fb86a84f24beb-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/1424-Nocturnal-Flight-St-Las-Vegas-NV-89138/453877210_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6945648",
+      "address": "9512 Valley Hills Ave, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 579999,
+      "rent_history": [
+        {
+          "date": "2026-11-10",
+          "rent": 599000
+        },
+        {
+          "date": "2026-11-04",
+          "rent": 630000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1930,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 29,
+      "first_seen_date": "2026-11-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/e68af5062d45f6f8fd02cadcda35dcf0-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9512-Valley-Hills-Ave-Las-Vegas-NV-89134/6945648_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -28567,7 +28941,7 @@
       "days_on_market": 0,
       "first_seen_date": "2026-12-02",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c4036a296bf18f2a4228f183f96f97db-p_e.jpg"
@@ -28677,9 +29051,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 105,
+      "days_on_market": 107,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -28973,38 +29347,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6942753",
-      "address": "9728 Ann Arbor Ln, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 589900,
-      "rent_history": [
-        {
-          "date": "2026-11-16",
-          "rent": 599900
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1899,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 32,
-      "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/5f69d63280dc996bd218ae3e21c9cd80-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/9728-Ann-Arbor-Ln-Las-Vegas-NV-89134/6942753_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "58341397",
       "address": "11261 Playa Caribe Ave, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -29110,9 +29452,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 75,
+      "days_on_market": 77,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29159,6 +29501,46 @@
       "source": "zillow"
     },
     {
+      "zpid": "6910376",
+      "address": "1701 Drifters Peak St, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 595000,
+      "rent_history": [
+        {
+          "date": "2026-11-16",
+          "rent": 600000
+        },
+        {
+          "date": "2026-09-07",
+          "rent": 619500
+        },
+        {
+          "date": "2026-08-10",
+          "rent": 625000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1576,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 85,
+      "first_seen_date": "2026-08-10",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/0bdaa7502cd48308b5b4923b5fa30e37-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/1701-Drifters-Peak-St-Las-Vegas-NV-89144/6910376_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "141739939",
       "address": "5638 Garriga Dr, Las Vegas, NV 89135",
       "zipcode": "89135",
@@ -29200,9 +29582,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 101,
+      "days_on_market": 103,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29335,9 +29717,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29631,38 +30013,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6945648",
-      "address": "9512 Valley Hills Ave, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 599000,
-      "rent_history": [
-        {
-          "date": "2026-11-04",
-          "rent": 630000
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1930,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 5,
-      "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-11-10",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/e68af5062d45f6f8fd02cadcda35dcf0-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/9512-Valley-Hills-Ave-Las-Vegas-NV-89134/6945648_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6950269",
       "address": "1756 Park Mesa Ln, Las Vegas, NV 89128",
       "zipcode": "89128",
@@ -29754,10 +30104,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 18,
+      "days_on_market": 27,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d7d89fcac3051607b1e0205f35c6595e-p_e.jpg"
@@ -29938,9 +30288,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 110,
+      "days_on_market": 112,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29983,6 +30333,38 @@
         "https://photos.zillowstatic.com/fp/2d5dddb04167d185c3b08d3c0b9180e3-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10280-Songsparrow-Ct-Las-Vegas-NV-89135/52211136_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "52211043",
+      "address": "2717 Grande Valley Dr, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 599999,
+      "rent_history": [
+        {
+          "date": "2026-11-01",
+          "rent": 609999
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1723,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 41,
+      "first_seen_date": "2026-10-25",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/6385e3c0817e72ae84c0fa767aa3d6b4-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2717-Grande-Valley-Dr-Las-Vegas-NV-89135/52211043_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -30040,7 +30422,7 @@
       "days_on_market": 1,
       "first_seen_date": "2026-09-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ae2dea2d35c599cfaf09bc786942fefc-p_e.jpg"
@@ -30113,42 +30495,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6910376",
-      "address": "1701 Drifters Peak St, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 600000,
-      "rent_history": [
-        {
-          "date": "2026-09-07",
-          "rent": 619500
-        },
-        {
-          "date": "2026-08-10",
-          "rent": 625000
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1576,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 67,
-      "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-11-16",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/0bdaa7502cd48308b5b4923b5fa30e37-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/1701-Drifters-Peak-St-Las-Vegas-NV-89144/6910376_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6939184",
       "address": "7628 Spruce Run Ct, Las Vegas, NV 89128",
       "zipcode": "89128",
@@ -30199,33 +30545,6 @@
         "https://photos.zillowstatic.com/fp/fdbf30130fd72936400c1c9fdcb01b9c-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/5389-Hollymead-Dr-Summerlin-NV-89135/118196270_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "52211043",
-      "address": "2717 Grande Valley Dr, Las Vegas, NV 89135",
-      "zipcode": "89135",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 609999,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "sqft": 1723,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 8,
-      "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-11-01",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/6385e3c0817e72ae84c0fa767aa3d6b4-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2717-Grande-Valley-Dr-Las-Vegas-NV-89135/52211043_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -30886,9 +31205,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 143,
+      "days_on_market": 145,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -31161,9 +31480,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 78,
+      "days_on_market": 80,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -31310,10 +31629,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 37,
+      "days_on_market": 71,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-10-31",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/fa8bba59681d2f8edf473d4281275b99-p_e.jpg"
@@ -31582,10 +31901,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 102,
+      "days_on_market": 117,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-11-19",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ca8fd2adcb6458a817467fe103f1b44b-p_e.jpg"
@@ -31771,6 +32090,50 @@
       "source": "zillow"
     },
     {
+      "zpid": "6939534",
+      "address": "2433 Chatfield Dr, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 634000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 634999
+        },
+        {
+          "date": "2026-10-13",
+          "rent": 635000
+        },
+        {
+          "date": "2026-10-10",
+          "rent": 655000
+        },
+        {
+          "date": "2026-10-01",
+          "rent": 659999
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 2638,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 78,
+      "first_seen_date": "2026-09-19",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/5b6b2736142a6d5339579c3056207f68-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2433-Chatfield-Dr-Las-Vegas-NV-89128/6939534_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "118198471",
       "address": "10524 Harvest Green Way, Summerlin, NV 89135",
       "zipcode": "89135",
@@ -31821,46 +32184,6 @@
         "https://photos.zillowstatic.com/fp/f3ee79ba9a88bbe791b5b2987cbfe698-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/community/cordillera/340940477_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6939534",
-      "address": "2433 Chatfield Dr, Las Vegas, NV 89128",
-      "zipcode": "89128",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 634999,
-      "rent_history": [
-        {
-          "date": "2026-10-13",
-          "rent": 635000
-        },
-        {
-          "date": "2026-10-10",
-          "rent": 655000
-        },
-        {
-          "date": "2026-10-01",
-          "rent": 659999
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 2638,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 76,
-      "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/5b6b2736142a6d5339579c3056207f68-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2433-Chatfield-Dr-Las-Vegas-NV-89128/6939534_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -31969,9 +32292,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 16,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32099,9 +32422,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 25,
+      "days_on_market": 27,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32269,12 +32592,64 @@
       "days_on_market": 117,
       "first_seen_date": "2026-08-10",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b1106efe54eb3af1344bb4d807b0b55b-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/809-Royal-Plum-Ln-Las-Vegas-NV-89144/6912230_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6912784",
+      "address": "340 Summer Palace Way, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 643000,
+      "rent_history": [
+        {
+          "date": "2026-11-22",
+          "rent": 645000
+        },
+        {
+          "date": "2026-11-16",
+          "rent": 650000
+        },
+        {
+          "date": "2026-10-28",
+          "rent": 664000
+        },
+        {
+          "date": "2026-08-28",
+          "rent": 675000
+        },
+        {
+          "date": "2026-08-16",
+          "rent": 690000
+        },
+        {
+          "date": "2026-08-10",
+          "rent": 695000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 2359,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 131,
+      "first_seen_date": "2026-07-28",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/474eefdfb85142143d0731e20e305834-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/340-Summer-Palace-Way-Las-Vegas-NV-89144/6912784_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -32342,9 +32717,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 112,
+      "days_on_market": 114,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32378,54 +32753,6 @@
         "https://photos.zillowstatic.com/fp/a346e019b50e9e6948de74e83f78c574-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2721-Faiss-Dr-Las-Vegas-NV-89134/6908343_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6912784",
-      "address": "340 Summer Palace Way, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 645000,
-      "rent_history": [
-        {
-          "date": "2026-11-16",
-          "rent": 650000
-        },
-        {
-          "date": "2026-10-28",
-          "rent": 664000
-        },
-        {
-          "date": "2026-08-28",
-          "rent": 675000
-        },
-        {
-          "date": "2026-08-16",
-          "rent": 690000
-        },
-        {
-          "date": "2026-08-10",
-          "rent": 695000
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 2359,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 119,
-      "first_seen_date": "2026-07-28",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/474eefdfb85142143d0731e20e305834-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/340-Summer-Palace-Way-Las-Vegas-NV-89144/6912784_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -32610,6 +32937,50 @@
       "source": "zillow"
     },
     {
+      "zpid": "295538548",
+      "address": "12388 Liberty Beacon Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 649900,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 674900
+        },
+        {
+          "date": "2026-10-28",
+          "rent": 699000
+        },
+        {
+          "date": "2026-08-28",
+          "rent": 719990
+        },
+        {
+          "date": "2026-08-16",
+          "rent": 724888
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 2100,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 41,
+      "first_seen_date": "2026-08-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/69b34b0385946086b18c65a154e5ab8a-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/12388-Liberty-Beacon-Ave-Las-Vegas-NV-89138/295538548_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6947452",
       "address": "1601 Vespertina Ct, Las Vegas, NV 89128",
       "zipcode": "89128",
@@ -32633,10 +33004,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 119,
+      "days_on_market": 128,
       "first_seen_date": "2026-08-01",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1803fded6381ea5914ab8134aba2b6eb-p_e.jpg"
@@ -32832,15 +33203,42 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 15,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2ac72cd71edc726173801ab8cd38336e-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/7605-Hackensack-Ct-Las-Vegas-NV-89128/6938998_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "452784506",
+      "address": "11552 Ashy Storm Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 649999,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 4.0,
+      "sqft": 2089,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/a70e3b662af1e21dda4ca7bbcf2848a1-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11552-Ashy-Storm-Ave-Las-Vegas-NV-89138/452784506_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -33452,6 +33850,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "246597021",
+      "address": "11355 Gravitation Dr, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "TOWNHOUSE",
+      "rent": 660000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2203,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/54604f4fd8e49f3d0e17a74c1fea287d-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11355-Gravitation-Dr-Las-Vegas-NV-89135/246597021_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "2058932523",
       "address": "11808 Black Canary Ave, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -33685,9 +34110,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 22,
       "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -33977,9 +34402,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 35,
+      "days_on_market": 37,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34040,46 +34465,6 @@
         "https://photos.zillowstatic.com/fp/448b068ef8aa1e1f92463de6952d0c19-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10809-Clarion-Ln-Las-Vegas-NV-89134/6909157_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "295538548",
-      "address": "12388 Liberty Beacon Ave, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 674900,
-      "rent_history": [
-        {
-          "date": "2026-10-28",
-          "rent": 699000
-        },
-        {
-          "date": "2026-08-28",
-          "rent": 719990
-        },
-        {
-          "date": "2026-08-16",
-          "rent": 724888
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 2100,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 35,
-      "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/69b34b0385946086b18c65a154e5ab8a-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/12388-Liberty-Beacon-Ave-Las-Vegas-NV-89138/295538548_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -34166,6 +34551,33 @@
         "https://photos.zillowstatic.com/fp/929b915b9d1ef7ac8976f06c4adaa621-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10613-Spring-Garden-Ct-Las-Vegas-NV-89134/6906640_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "61195451",
+      "address": "11520 Crimson Rose Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 675000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1904,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/9393a814fef8a9eb943235bad748d1bf-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11520-Crimson-Rose-Ave-Las-Vegas-NV-89138/61195451_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -34491,9 +34903,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 71,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34644,9 +35056,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 162,
+      "days_on_market": 164,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34879,10 +35291,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 47,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-10-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0e4fe9a595a9786c702db2b6380f1886-p_e.jpg"
@@ -35249,9 +35661,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 84,
+      "days_on_market": 86,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -35362,9 +35774,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 22,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -35641,7 +36053,7 @@
       "days_on_market": 42,
       "first_seen_date": "2026-10-22",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e83371bfc2012d7193b502b170efe632-p_e.jpg"
@@ -35804,10 +36216,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 84,
+      "days_on_market": 0,
       "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/af3c60a3fe2f8228d4ab2b0b9d6f0e40-p_e.jpg"
@@ -35851,7 +36263,7 @@
       "days_on_market": 19,
       "first_seen_date": "2026-08-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/cc2764fe58e1fa4942f251c9ed4f4ffc-p_e.jpg"
@@ -36047,10 +36459,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 23,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-11-16",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5cffb12fada413616451fd262503588c-p_e.jpg"
@@ -36131,7 +36543,7 @@
       "days_on_market": 12,
       "first_seen_date": "2026-11-22",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e51cc9dd058217484c82403becd08a35-p_e.jpg"
@@ -36164,10 +36576,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 31,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-11-13",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/175a03c5ca18453819b604f87c8f700e-p_e.jpg"
@@ -37014,7 +37426,7 @@
       "days_on_market": 47,
       "first_seen_date": "2026-10-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/bb0604aa788f0650a87dadb921b37dd0-p_e.jpg"
@@ -37159,7 +37571,7 @@
       "days_on_market": 148,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ba08709f670ecf2accc8f319a784131b-p_e.jpg"
@@ -37292,6 +37704,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "6914977",
+      "address": "160 Swale Ln, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 749900,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1720,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://maps.googleapis.com/maps/api/staticmap?mobile=false&sensor=true&maptype=satellite&size=575x242&zoom=17&center=36.173255920410156,-115.32636260986328&key=AIzaSyBWYJWCA8FNMQvSe_k3LKfDGJaEgdKwsco&signature=K2kCPycgEFBHYaNbHYhem4Jx0ZY="
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/160-Swale-Ln-Las-Vegas-NV-89144/6914977_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6937386",
       "address": "2600 Port Of Call Dr, Las Vegas, NV 89128",
       "zipcode": "89128",
@@ -37306,9 +37745,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -37363,7 +37802,7 @@
       "days_on_market": 39,
       "first_seen_date": "2026-09-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ea49f25f438a33d5437d03579e69ec04-p_e.jpg"
@@ -37740,9 +38179,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 46,
+      "days_on_market": 48,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -37826,9 +38265,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -38165,9 +38604,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -38475,6 +38914,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "123485974",
+      "address": "12301 Sandy Peak Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 788000,
+      "rent_history": [],
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 2520,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/ef3e8ac21a2a015e4c7c2a45759b96fe-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/12301-Sandy-Peak-Ave-Las-Vegas-NV-89138/123485974_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "351907344",
       "address": "11548 Salt Creek Ave, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -38525,9 +38991,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-10-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -38669,9 +39135,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 91,
+      "days_on_market": 93,
       "first_seen_date": "2026-07-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39141,10 +39607,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 48,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b7e742c313bdcab507b2e73edc3a2745-p_e.jpg"
@@ -39354,9 +39820,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 9,
       "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39718,7 +40184,7 @@
       "days_on_market": 188,
       "first_seen_date": "2026-09-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/678cfbe18f872f613ac9b45bae5270d0-p_e.jpg"
@@ -39796,10 +40262,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 16,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0653ef93bc1009d7156a6dda7cd9ea40-p_e.jpg"
@@ -40197,7 +40663,7 @@
       "days_on_market": 188,
       "first_seen_date": "2026-09-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b8216fd418feb8fa33ea0bf11e29b876-p_e.jpg"
@@ -40392,9 +40858,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 22,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40595,9 +41061,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40712,6 +41178,42 @@
         "https://photos.zillowstatic.com/fp/320a9a08028f9720f949e7e4f980dfd6-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/1847-Endless-Song-Dr-Las-Vegas-NV-89138/465027795_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "55108026",
+      "address": "1855 Taylorville St, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 859900,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 879900
+        },
+        {
+          "date": "2026-10-28",
+          "rent": 899990
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2532,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 74,
+      "first_seen_date": "2026-09-22",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/5a252bddebcf3c93a1a73d2f852bb9de-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/1855-Taylorville-St-Las-Vegas-NV-89135/55108026_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -41080,7 +41582,7 @@
       "days_on_market": 174,
       "first_seen_date": "2026-07-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/601da1a434397e8a714e69cded452139-p_e.jpg"
@@ -41104,9 +41606,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 16,
+      "days_on_market": 18,
       "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41140,6 +41642,46 @@
         "https://photos.zillowstatic.com/fp/2914f4376ad409b96ffb1e209f39b42c-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/11568-Bradford-Commons-Dr-Las-Vegas-NV-89135/79872741_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "2063213443",
+      "address": "11617 Falcon Gorge Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 875000,
+      "rent_history": [
+        {
+          "date": "2026-11-22",
+          "rent": 891000
+        },
+        {
+          "date": "2026-09-19",
+          "rent": 949000
+        },
+        {
+          "date": "2026-08-25",
+          "rent": 969900
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2335,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-08-19",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/9cfab5913b2006c2943ac7932d326ddc-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11617-Falcon-Gorge-Ave-Las-Vegas-NV-89138/2063213443_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -41389,38 +41931,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "55108026",
-      "address": "1855 Taylorville St, Las Vegas, NV 89135",
-      "zipcode": "89135",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 879900,
-      "rent_history": [
-        {
-          "date": "2026-10-28",
-          "rent": 899990
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 2532,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 72,
-      "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/5a252bddebcf3c93a1a73d2f852bb9de-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/1855-Taylorville-St-Las-Vegas-NV-89135/55108026_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "52225379",
       "address": "10936 Mount Royal Ave, Las Vegas, NV 89144",
       "zipcode": "89144",
@@ -41435,9 +41945,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41620,7 +42130,7 @@
       "days_on_market": 56,
       "first_seen_date": "2026-10-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3607d763c4a1b51feae8c1d355ce64ea-p_e.jpg"
@@ -41708,51 +42218,15 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 66,
+      "days_on_market": 68,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8b3ac2ec58fd2fdc38cd95d363909a56-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/11563-Midnight-Melody-Ave-Las-Vegas-NV-89138/339486060_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "2063213443",
-      "address": "11617 Falcon Gorge Ave, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 891000,
-      "rent_history": [
-        {
-          "date": "2026-09-19",
-          "rent": 949000
-        },
-        {
-          "date": "2026-08-25",
-          "rent": 969900
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 2335,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 15,
-      "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/9cfab5913b2006c2943ac7932d326ddc-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/11617-Falcon-Gorge-Ave-Las-Vegas-NV-89138/2063213443_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -41838,7 +42312,7 @@
       "days_on_market": 29,
       "first_seen_date": "2026-11-04",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ad3cf10fb6d4c4529cd2bac72218eaee-p_e.jpg"
@@ -41921,9 +42395,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 44,
+      "days_on_market": 46,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41984,6 +42458,38 @@
         "https://photos.zillowstatic.com/fp/191315fa3193ee98b0b208fa281ea49a-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/517-Tuscany-View-St-Las-Vegas-NV-89145/6970679_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "123484970",
+      "address": "5707 Mesa Mountain Dr, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 899000,
+      "rent_history": [
+        {
+          "date": "2026-10-22",
+          "rent": 999800
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 2590,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 52,
+      "first_seen_date": "2026-10-16",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/b34b1134edb44f7060b17cd2c5eff2e9-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/5707-Mesa-Mountain-Dr-Las-Vegas-NV-89135/123484970_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -42133,9 +42639,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 60,
+      "days_on_market": 63,
       "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42247,9 +42753,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 89,
+      "days_on_market": 91,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -43242,9 +43748,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -43534,9 +44040,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 92,
+      "days_on_market": 95,
       "first_seen_date": "2026-07-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -43588,9 +44094,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -43677,7 +44183,7 @@
       "days_on_market": 59,
       "first_seen_date": "2026-10-04",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/33c6cdadca8cd09042346d24f15a71b6-p_e.jpg"
@@ -43715,33 +44221,6 @@
         "https://photos.zillowstatic.com/fp/fcd731d0a25f11ec7f4b4eadffe75123-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/560-Preston-Oak-Pl-Las-Vegas-NV-89138/454247021_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "123484970",
-      "address": "5707 Mesa Mountain Dr, Las Vegas, NV 89135",
-      "zipcode": "89135",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 999800,
-      "rent_history": [],
-      "bedrooms": 4,
-      "bathrooms": 4.0,
-      "sqft": 2590,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 8,
-      "first_seen_date": "2026-10-16",
-      "last_confirmed_date": "2026-10-22",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/b34b1134edb44f7060b17cd2c5eff2e9-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/5707-Mesa-Mountain-Dr-Las-Vegas-NV-89135/123484970_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -44252,7 +44731,7 @@
       "days_on_market": 105,
       "first_seen_date": "2026-08-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1b8a077ef7a0f0d0e14d8ae54c6049ff-p_e.jpg"
@@ -44281,9 +44760,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 22,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44308,9 +44787,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 13,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44605,9 +45084,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44754,7 +45233,7 @@
       "days_on_market": 139,
       "first_seen_date": "2026-07-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c4056d150e311f153452ed6f3fe2ada9-p_e.jpg"
@@ -44882,9 +45361,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 37,
+      "days_on_market": 39,
       "first_seen_date": "2026-10-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44953,9 +45432,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45196,9 +45675,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 42,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45390,9 +45869,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 28,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45530,9 +46009,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 15,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45705,7 +46184,7 @@
       "days_on_market": 69,
       "first_seen_date": "2026-09-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4f64ee89f380fad653b9e771ca7dff37-p_e.jpg"
@@ -45729,9 +46208,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 13,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45940,7 +46419,7 @@
       "days_on_market": 145,
       "first_seen_date": "2026-12-02",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/25ea39aecc84318958f14b86184e3b00-p_e.jpg"
@@ -46026,7 +46505,7 @@
       "days_on_market": 36,
       "first_seen_date": "2026-10-31",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ef009b5240317dd9f8a288f38e9501da-p_e.jpg"
@@ -46058,7 +46537,7 @@
       "days_on_market": 45,
       "first_seen_date": "2026-10-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3cdc2cbbd8e31cabb83e7f9cdf387614-p_e.jpg"
@@ -46144,7 +46623,7 @@
       "days_on_market": 76,
       "first_seen_date": "2026-07-22",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/7f24ceaa60af38f9a0af1f8b38450236-p_e.jpg"
@@ -46320,9 +46799,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 28,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -46490,6 +46969,33 @@
         "https://photos.zillowstatic.com/fp/87406149f0f824bf52bada536f24dc42-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/113-S-Buteo-Woods-Ln-Las-Vegas-NV-89144/53364526_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6970058",
+      "address": "9328 Provence Garden Ln, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1225000,
+      "rent_history": [],
+      "bedrooms": 4,
+      "bathrooms": 5.0,
+      "sqft": 4777,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/4bede2b2cd7b73f6db852d8edc02a86d-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9328-Provence-Garden-Ln-Las-Vegas-NV-89145/6970058_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -46915,15 +47421,55 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 15,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/afadd34e8b563240364a8dbf6014fc0d-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/382-Rancho-La-Costa-St-Las-Vegas-NV-89138/59433315_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "63043949",
+      "address": "11317 Altura Vista Dr, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1285000,
+      "rent_history": [
+        {
+          "date": "2026-11-16",
+          "rent": 1290000
+        },
+        {
+          "date": "2026-10-19",
+          "rent": 1295000
+        },
+        {
+          "date": "2026-10-07",
+          "rent": 1350000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2683,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 83,
+      "first_seen_date": "2026-09-13",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/f2b41f8a7664ede93afa7b2bbfdcf25b-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11317-Altura-Vista-Dr-Las-Vegas-NV-89138/63043949_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -46987,42 +47533,6 @@
         "https://photos.zillowstatic.com/fp/b6d368b13e1cf6fff0980ac4733a4461-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10584-Abisso-Dr-Las-Vegas-NV-89135/59436385_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "63043949",
-      "address": "11317 Altura Vista Dr, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1290000,
-      "rent_history": [
-        {
-          "date": "2026-10-19",
-          "rent": 1295000
-        },
-        {
-          "date": "2026-10-07",
-          "rent": 1350000
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 2683,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 65,
-      "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-11-16",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/f2b41f8a7664ede93afa7b2bbfdcf25b-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/11317-Altura-Vista-Dr-Las-Vegas-NV-89138/63043949_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -47109,9 +47619,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 70,
+      "days_on_market": 72,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -47235,6 +47745,50 @@
       "source": "zillow"
     },
     {
+      "zpid": "6912360",
+      "address": "1001 Sleepy Creek Ct, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1299000,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 1345000
+        },
+        {
+          "date": "2026-11-13",
+          "rent": 1300000
+        },
+        {
+          "date": "2026-11-10",
+          "rent": 1345000
+        },
+        {
+          "date": "2026-11-04",
+          "rent": 1350000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "sqft": 2668,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-10-19",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/008d67d386f95f6462a2a1a8925b6564-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/1001-Sleepy-Creek-Ct-Las-Vegas-NV-89144/6912360_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "141710107",
       "address": "12118 Rojo Roma Ave, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -47335,10 +47889,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 77,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/679f2fcd149d821729cb6023ba57c84f-p_e.jpg"
@@ -47627,6 +48181,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "459928240",
+      "address": "525 Stowell Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1324990,
+      "rent_history": [
+        {
+          "date": "2026-11-19",
+          "rent": 1349990
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 5.0,
+      "sqft": 3027,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 315,
+      "first_seen_date": "2026-11-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/2f25bf9d5d64e122932c620527c528b7-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/525-Stowell-Ave-Las-Vegas-NV-89138/459928240_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "295537964",
       "address": "10960 Ansel Dr, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -47650,6 +48236,38 @@
         "https://photos.zillowstatic.com/fp/cae1b0e1acc2f3f020b0045035e635e4-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10960-Ansel-Dr-Las-Vegas-NV-89138/295537964_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6908187",
+      "address": "2504 Blairsden St, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1325000,
+      "rent_history": [
+        {
+          "date": "2026-11-28",
+          "rent": 1350000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2577,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 47,
+      "first_seen_date": "2026-10-19",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/330469ad573a5b2afd75d8607696ab4c-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/2504-Blairsden-St-Las-Vegas-NV-89134/6908187_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -47708,9 +48326,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 46,
+      "days_on_market": 49,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -47744,46 +48362,6 @@
         "https://photos.zillowstatic.com/fp/48ad7d4f6c5275cee799a37eefe867f2-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/526-Carter-House-Ave-Las-Vegas-NV-89138/461112824_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6912360",
-      "address": "1001 Sleepy Creek Ct, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1345000,
-      "rent_history": [
-        {
-          "date": "2026-11-13",
-          "rent": 1300000
-        },
-        {
-          "date": "2026-11-10",
-          "rent": 1345000
-        },
-        {
-          "date": "2026-11-04",
-          "rent": 1350000
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "sqft": 2668,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 14,
-      "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/008d67d386f95f6462a2a1a8925b6564-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/1001-Sleepy-Creek-Ct-Las-Vegas-NV-89144/6912360_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -47887,9 +48465,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 25,
+      "days_on_market": 27,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -47914,42 +48492,15 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 29,
+      "days_on_market": 31,
       "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/6b38e075c42554196297d0fa5d6b2587-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/396-Forsyth-Park-St-Las-Vegas-NV-89138/2064098741_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "459928240",
-      "address": "525 Stowell Ave, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1349990,
-      "rent_history": [],
-      "bedrooms": 4,
-      "bathrooms": 5.0,
-      "sqft": 3027,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 300,
-      "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-11-19",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/2f25bf9d5d64e122932c620527c528b7-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/525-Stowell-Ave-Las-Vegas-NV-89138/459928240_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -48089,33 +48640,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6908187",
-      "address": "2504 Blairsden St, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1350000,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 2577,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 41,
-      "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/330469ad573a5b2afd75d8607696ab4c-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/2504-Blairsden-St-Las-Vegas-NV-89134/6908187_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "66848921",
       "address": "5152 Estasi St, Las Vegas, NV 89135",
       "zipcode": "89135",
@@ -48133,7 +48657,7 @@
       "days_on_market": 113,
       "first_seen_date": "2026-12-02",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8a331047c2942fb96ae2ac9e4e2e7c8f-p_e.jpg"
@@ -48211,9 +48735,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48355,10 +48879,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 34,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/17ee64c468d9d4e60c4c9a01214f3ca5-p_e.jpg"
@@ -48428,6 +48952,38 @@
         "https://photos.zillowstatic.com/fp/e1d0ae6f153c32a06784726c4c8b3b40-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/801-Aquitaine-Ct-Las-Vegas-NV-89145/6970079_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6970114",
+      "address": "9312 Fontainbleu Dr, Las Vegas, NV 89145",
+      "zipcode": "89145",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1375000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 1495000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 5.0,
+      "sqft": 4424,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 71,
+      "first_seen_date": "2026-09-25",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/06785d3ea6eca363a538910f80a0e217-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9312-Fontainbleu-Dr-Las-Vegas-NV-89145/6970114_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -48526,9 +49082,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 97,
+      "days_on_market": 100,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48716,9 +49272,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 32,
+      "days_on_market": 35,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48775,9 +49331,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 16,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48873,9 +49429,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 65,
+      "days_on_market": 67,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49089,9 +49645,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 6,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49143,10 +49699,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 6,
+      "days_on_market": 27,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-11-13",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/6ad4f6bb1d59d5df7381b23680bfce39-p_e.jpg"
@@ -49318,33 +49874,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6970114",
-      "address": "9312 Fontainbleu Dr, Las Vegas, NV 89145",
-      "zipcode": "89145",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1495000,
-      "rent_history": [],
-      "bedrooms": 4,
-      "bathrooms": 5.0,
-      "sqft": 4424,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 69,
-      "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/06785d3ea6eca363a538910f80a0e217-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/9312-Fontainbleu-Dr-Las-Vegas-NV-89145/6970114_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6944360",
       "address": "9817 Edgeview Pl, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -49426,6 +49955,54 @@
       "source": "zillow"
     },
     {
+      "zpid": "6968642",
+      "address": "420 Pinnacle Heights Ln, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1499000,
+      "rent_history": [
+        {
+          "date": "2026-12-02",
+          "rent": 1549000
+        },
+        {
+          "date": "2026-11-04",
+          "rent": 1595000
+        },
+        {
+          "date": "2026-10-07",
+          "rent": 1599999
+        },
+        {
+          "date": "2026-09-22",
+          "rent": 1650000
+        },
+        {
+          "date": "2026-08-16",
+          "rent": 1699999
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 4.0,
+      "sqft": 2984,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-07-16",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/2e819305c97faa7b7672c9d4d7e5d9bf-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/420-Pinnacle-Heights-Ln-Las-Vegas-NV-89144/6968642_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6968653",
       "address": "425 Proud Eagle Ln, Las Vegas, NV 89144",
       "zipcode": "89144",
@@ -49448,7 +50025,7 @@
       "days_on_market": 25,
       "first_seen_date": "2026-07-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4e69cfe34dc212ca77b45e3c89ce0b04-p_e.jpg"
@@ -49567,9 +50144,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 21,
+      "days_on_market": 23,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49941,50 +50518,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6968642",
-      "address": "420 Pinnacle Heights Ln, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1549000,
-      "rent_history": [
-        {
-          "date": "2026-11-04",
-          "rent": 1595000
-        },
-        {
-          "date": "2026-10-07",
-          "rent": 1599999
-        },
-        {
-          "date": "2026-09-22",
-          "rent": 1650000
-        },
-        {
-          "date": "2026-08-16",
-          "rent": 1699999
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 4.0,
-      "sqft": 2984,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 26,
-      "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
-      "available": true,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/2e819305c97faa7b7672c9d4d7e5d9bf-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/420-Pinnacle-Heights-Ln-Las-Vegas-NV-89144/6968642_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "295540176",
       "address": "12287 Skyracer Dr, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -50002,7 +50535,7 @@
       "days_on_market": 7,
       "first_seen_date": "2026-11-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/583018a001f86391041dc95819d041d8-p_e.jpg"
@@ -50347,10 +50880,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 17,
+      "days_on_market": 23,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ba79ac5b84ed6cb3596546a50926adac-p_e.jpg"
@@ -50473,6 +51006,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "6968631",
+      "address": "508 Pinnacle Heights Ln, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1650000,
+      "rent_history": [],
+      "bedrooms": 5,
+      "bathrooms": 5.0,
+      "sqft": 3982,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2026-12-04",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/41be1121a562cbb0b504ea73298e7445-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/508-Pinnacle-Heights-Ln-Las-Vegas-NV-89144/6968631_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6970052",
       "address": "805 Ville Franche St, Las Vegas, NV 89145",
       "zipcode": "89145",
@@ -50519,9 +51079,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 96,
+      "days_on_market": 98,
       "first_seen_date": "2026-08-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -50554,7 +51114,7 @@
       "days_on_market": 95,
       "first_seen_date": "2026-08-31",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/fc1e1ff5ae9f267ea8f205f3d80352ef-p_e.jpg"
@@ -51134,7 +51694,7 @@
       "days_on_market": 27,
       "first_seen_date": "2026-11-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/fcbb0d8e4021809b2949e2457cee19f8-p_e.jpg"
@@ -51299,7 +51859,7 @@
       "days_on_market": 81,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4ec0d94cd98db40f055b3d3e70081851-p_e.jpg"
@@ -51358,7 +51918,7 @@
       "days_on_market": 33,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2322b8af4cb1a861930692409153680e-p_e.jpg"
@@ -51649,7 +52209,7 @@
       "days_on_market": 61,
       "first_seen_date": "2026-07-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ac8978d5c97fbbdd140a63505307f135-p_e.jpg"
@@ -51712,7 +52272,7 @@
       "days_on_market": 48,
       "first_seen_date": "2026-09-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/90aa0c9760237ef8dcaf881e71400062-p_e.jpg"
@@ -51736,9 +52296,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 57,
+      "days_on_market": 59,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -51803,9 +52363,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 11,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52097,9 +52657,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 9,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52326,7 +52886,7 @@
       "days_on_market": 14,
       "first_seen_date": "2026-11-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/87fffeab5c8a9c29867bf475d981834f-p_e.jpg"
@@ -52350,9 +52910,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52385,7 +52945,7 @@
       "days_on_market": 31,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/18719d4ee748d80250426b0659aac56e-p_e.jpg"
@@ -52495,9 +53055,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 6,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52670,7 +53230,7 @@
       "days_on_market": 26,
       "first_seen_date": "2026-11-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/33723506a62e536498b910410d275b2c-p_e.jpg"
@@ -52769,7 +53329,7 @@
       "days_on_market": 18,
       "first_seen_date": "2026-08-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d0958ba953bbbcb22c7e5dd4843b33e3-p_e.jpg"
@@ -52796,7 +53356,7 @@
       "days_on_market": 249,
       "first_seen_date": "2026-07-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/48d10bc4109f8ddd5afb89579f99fc00-p_e.jpg"
@@ -52856,10 +53416,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 23,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-11-22",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/edf9c1717995020b7e237a44c36d4588-p_e.jpg"
@@ -53088,10 +53648,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 10,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/dba9c1ea263b995f916246faff4e5950-p_e.jpg"
@@ -53489,9 +54049,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 61,
+      "days_on_market": 63,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53865,7 +54425,7 @@
       "days_on_market": 1,
       "first_seen_date": "2026-12-02",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/6a628ed570754c4049a06c2a3ea016ed-p_e.jpg"
@@ -53919,7 +54479,7 @@
       "days_on_market": 13,
       "first_seen_date": "2026-11-22",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/da258c85f7f8f98fc0ef5a5428a83ee4-p_e.jpg"
@@ -54174,15 +54734,51 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 20,
       "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-11-19",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b1ba3d1378e2b1a5dae0a610a33f59c7-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2989-Harbor-Cove-Dr-Las-Vegas-NV-89128/6936957_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "295540472",
+      "address": "10752 Patina Hills Ct, Summerlin, NV 89135",
+      "zipcode": "89135",
+      "city": "Summerlin",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 2350000,
+      "rent_history": [
+        {
+          "date": "2026-11-04",
+          "rent": 2499900
+        },
+        {
+          "date": "2026-10-13",
+          "rent": 2595000
+        }
+      ],
+      "bedrooms": 4,
+      "bathrooms": 5.0,
+      "sqft": 4557,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 55,
+      "first_seen_date": "2026-09-13",
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/99db9495e7a09e5a3e28efab5f3d6746-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10752-Patina-Hills-Ct-Summerlin-NV-89135/295540472_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -54406,7 +55002,7 @@
       "days_on_market": 85,
       "first_seen_date": "2026-08-10",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/dc61838d6a9acb160a4def35fe6c6f3f-p_e.jpg"
@@ -54627,7 +55223,7 @@
       "days_on_market": 116,
       "first_seen_date": "2026-08-10",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/7d27455c520f8282b81839a86fc3fedb-p_e.jpg"
@@ -54998,9 +55594,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -55033,7 +55629,7 @@
       "days_on_market": 39,
       "first_seen_date": "2026-10-25",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ae6601b99fbb29e62af767cb07376e3f-p_e.jpg"
@@ -55066,9 +55662,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 35,
+      "days_on_market": 37,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -55134,38 +55730,6 @@
         "https://photos.zillowstatic.com/fp/97d4dbb30ca7344178421cde7e4e2a74-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10824-Agate-Cliffs-Ave-Las-Vegas-NV-89135/453879840_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "295540472",
-      "address": "10752 Patina Hills Ct, Summerlin, NV 89135",
-      "zipcode": "89135",
-      "city": "Summerlin",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 2499900,
-      "rent_history": [
-        {
-          "date": "2026-10-13",
-          "rent": 2595000
-        }
-      ],
-      "bedrooms": 4,
-      "bathrooms": 5.0,
-      "sqft": 4557,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 25,
-      "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-11-04",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/99db9495e7a09e5a3e28efab5f3d6746-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/10752-Patina-Hills-Ct-Summerlin-NV-89135/295540472_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -55376,7 +55940,7 @@
       "days_on_market": 29,
       "first_seen_date": "2026-11-04",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/981e8633ac37509788515d8492385236-p_e.jpg"
@@ -55435,7 +55999,7 @@
       "days_on_market": 205,
       "first_seen_date": "2026-07-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1fb1610d9c520fc7e957cae77d73a8d1-p_e.jpg"
@@ -55582,9 +56146,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 14,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -55838,7 +56402,7 @@
       "days_on_market": 13,
       "first_seen_date": "2026-09-28",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ef87b2053c2c9fff99c791f620357f89-p_e.jpg"
@@ -55889,10 +56453,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 139,
+      "days_on_market": 0,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-10-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c433f279a22dbf2271e6be91d1f3d921-p_e.jpg"
@@ -56076,7 +56640,7 @@
       "days_on_market": 215,
       "first_seen_date": "2026-07-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ddb87d588b7a5487d13f49703471d4dd-p_e.jpg"
@@ -56105,9 +56669,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56153,9 +56717,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 64,
+      "days_on_market": 66,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56293,9 +56857,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 5,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56347,9 +56911,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 6,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56492,9 +57056,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 4,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56563,7 +57127,7 @@
       "days_on_market": 166,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/514fbfc66b016dce51acbe5e1ff6ff83-p_e.jpg"
@@ -56879,9 +57443,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 16,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57080,7 +57644,7 @@
       "days_on_market": 58,
       "first_seen_date": "2026-10-07",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5d54abef77204946c6aa3774300794a6-p_e.jpg"
@@ -57239,9 +57803,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 16,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57293,9 +57857,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57374,9 +57938,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57499,7 +58063,7 @@
       "days_on_market": 152,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/252b58d2afa8f906c6a07c922f8ad38d-p_e.jpg"
@@ -57523,10 +58087,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 56,
+      "days_on_market": 1,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/59fde1bab494f706195b694b1c850ad1-p_e.jpg"
@@ -57888,9 +58452,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 22,
+      "days_on_market": 24,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57982,7 +58546,7 @@
       "days_on_market": 364,
       "first_seen_date": "2026-07-19",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/7f6da9fb97815fe285920d63e676cf19-p_e.jpg"
@@ -58033,9 +58597,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 28,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -58092,9 +58656,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 64,
+      "days_on_market": 66,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -58227,9 +58791,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 24,
+      "days_on_market": 26,
       "first_seen_date": "2026-11-10",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -58372,9 +58936,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 21,
       "first_seen_date": "2026-10-28",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -58465,7 +59029,7 @@
       "days_on_market": 84,
       "first_seen_date": "2026-09-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c4af18a5766ff39b308f0afc433f9f09-p_e.jpg"
@@ -58489,10 +59053,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 23,
+      "days_on_market": 29,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-11-28",
-      "available": false,
+      "last_confirmed_date": "2026-12-04",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ffbbc87cc09c7ddccd76d32ea7303403-p_e.jpg"
@@ -58519,7 +59083,7 @@
       "days_on_market": 113,
       "first_seen_date": "2026-08-13",
       "last_confirmed_date": "2026-12-02",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a3fcad852e481be41b1dca48bcef64c6-p_e.jpg"
@@ -58963,9 +59527,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 9,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -58990,9 +59554,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 47,
+      "days_on_market": 50,
       "first_seen_date": "2026-10-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59017,9 +59581,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 15,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59076,9 +59640,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 17,
+      "days_on_market": 19,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59202,9 +59766,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 60,
+      "days_on_market": 62,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59325,9 +59889,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 21,
+      "days_on_market": 23,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59384,9 +59948,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 56,
+      "days_on_market": 59,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59411,9 +59975,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 294,
+      "days_on_market": 296,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59438,9 +60002,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 267,
+      "days_on_market": 269,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-02",
+      "last_confirmed_date": "2026-12-04",
       "available": true,
       "photo_count": 1,
       "photos": [
