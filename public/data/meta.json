@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-19T15:44:01.708693+00:00",
+  "last_updated": "2026-12-22T15:42:48.725173+00:00",
   "total_active": 246,
-  "added_this_run": 18,
-  "removed_this_run": 71,
+  "added_this_run": 17,
+  "removed_this_run": 64,
   "api_calls_used": 6,
-  "errors": [
-    "Zillow scraper fetch failed: Server error '502 Bad Gateway' for url 'https://zillow-com-live-data-scraper-api.p.rapidapi.com/agentForRentProperties?url=https%3A%2F%2Fwww.zillow.com%2Fprofile%2FEhren%2520Alessi%2520CEO&page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
-  ],
-  "zillow_scraper_added": 0,
-  "zillow_scraper_removed": 0,
-  "zillow_scraper_api_calls": 0
+  "errors": []
 }
