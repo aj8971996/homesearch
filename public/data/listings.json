@@ -5661,9 +5661,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -5693,9 +5693,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 70,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -5820,9 +5820,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 77,
+      "days_on_market": 78,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -5906,9 +5906,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 6,
+      "days_on_market": 7,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6051,9 +6051,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 5,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6142,10 +6142,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 52,
+      "days_on_market": 56,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/52a8a4df940dc0dc2da40ee86417449d-p_e.jpg"
@@ -6208,7 +6208,7 @@
       "days_on_market": 226,
       "first_seen_date": "2026-07-19",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/35257e7b7147e9f0042a9fd8c42f609e-p_e.jpg"
@@ -6469,7 +6469,7 @@
       "days_on_market": 172,
       "first_seen_date": "2026-12-28",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ccd23c4d9fb73a2df42d9ea92e723b43-p_e.jpg"
@@ -6557,10 +6557,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 119,
+      "days_on_market": 190,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-10-22",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/abb5eb4b40ffc93ae7d54faecc18c1ea-p_e.jpg"
@@ -6878,9 +6878,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 84,
+      "days_on_market": 85,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -6971,7 +6971,7 @@
       "days_on_market": 55,
       "first_seen_date": "2026-11-07",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/fbfd524cc92c5a1581578df7e10fe8eb-p_e.jpg"
@@ -7569,9 +7569,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 43,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -7604,7 +7604,7 @@
       "days_on_market": 111,
       "first_seen_date": "2026-09-13",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/46db744824df65c045a809c2cdd8d3b5-p_e.jpg"
@@ -7945,9 +7945,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 100,
+      "days_on_market": 101,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8007,7 +8007,7 @@
       "days_on_market": 22,
       "first_seen_date": "2026-12-11",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/51cc4752749c70531ea874bc0768f33d-p_e.jpg"
@@ -8311,9 +8311,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 55,
+      "days_on_market": 56,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8607,7 +8607,7 @@
       "days_on_market": 71,
       "first_seen_date": "2026-10-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5e88867a670dfc101d42f7f7fe32ee59-p_e.jpg"
@@ -8631,9 +8631,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 29,
+      "days_on_market": 30,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8663,9 +8663,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 55,
+      "days_on_market": 56,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8690,15 +8690,51 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 20,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5a506dfbf246a06db1369067f035775d-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/7209-Old-Mission-Dr-Las-Vegas-NV-89128/6952217_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6943253",
+      "address": "9408 Yucca Blossom Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 350000,
+      "rent_history": [
+        {
+          "date": "2026-12-11",
+          "rent": 365000
+        },
+        {
+          "date": "2026-09-25",
+          "rent": 385000
+        }
+      ],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1105,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 2,
+      "first_seen_date": "2026-09-19",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/87def71f04bb6a8a8d6459a9bfa71005-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/9408-Yucca-Blossom-Dr-Las-Vegas-NV-89134/6943253_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -8722,9 +8758,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 32,
+      "days_on_market": 33,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8754,9 +8790,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 51,
+      "days_on_market": 52,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -8935,7 +8971,7 @@
       "days_on_market": 10,
       "first_seen_date": "2026-12-22",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8de38f2f9751a78c39ce03dd271651ae-p_e.jpg"
@@ -9457,38 +9493,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6943253",
-      "address": "9408 Yucca Blossom Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 365000,
-      "rent_history": [
-        {
-          "date": "2026-09-25",
-          "rent": 385000
-        }
-      ],
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "sqft": 1105,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 84,
-      "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-11",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/87def71f04bb6a8a8d6459a9bfa71005-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/9408-Yucca-Blossom-Dr-Las-Vegas-NV-89134/6943253_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "6909086",
       "address": "10709 Dover Creek Ave, Las Vegas, NV 89134",
       "zipcode": "89134",
@@ -9508,9 +9512,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-10-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9698,9 +9702,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 38,
+      "days_on_market": 39,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9734,9 +9738,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 47,
+      "days_on_market": 48,
       "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9793,9 +9797,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 90,
+      "days_on_market": 91,
       "first_seen_date": "2026-12-11",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -9969,9 +9973,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 50,
+      "days_on_market": 51,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10023,9 +10027,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 49,
+      "days_on_market": 50,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10342,9 +10346,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 55,
+      "days_on_market": 56,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10378,9 +10382,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 13,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10509,9 +10513,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 114,
+      "days_on_market": 115,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -10918,7 +10922,7 @@
       "days_on_market": 150,
       "first_seen_date": "2026-08-07",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8a40c70ab300617491121c65a21ae99c-p_e.jpg"
@@ -11005,9 +11009,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 61,
+      "days_on_market": 62,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -11302,9 +11306,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 104,
+      "days_on_market": 105,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -11578,9 +11582,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 105,
+      "days_on_market": 106,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -11992,9 +11996,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 14,
       "first_seen_date": "2026-12-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12137,9 +12141,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 83,
+      "days_on_market": 84,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12272,9 +12276,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 135,
+      "days_on_market": 136,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -12939,10 +12943,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 36,
+      "days_on_market": 79,
       "first_seen_date": "2026-10-28",
-      "last_confirmed_date": "2026-11-19",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2479bfc02fe6fff548ac7634c6919314-p_e.jpg"
@@ -13068,7 +13072,7 @@
       "days_on_market": 115,
       "first_seen_date": "2026-09-07",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c93cf951f9177bd9a55ebeb12cb3b3a9-p_e.jpg"
@@ -13124,9 +13128,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 47,
+      "days_on_market": 48,
       "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13218,9 +13222,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 14,
       "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13349,9 +13353,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 72,
+      "days_on_market": 73,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13408,9 +13412,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 13,
+      "days_on_market": 14,
       "first_seen_date": "2026-12-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13472,9 +13476,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 160,
+      "days_on_market": 161,
       "first_seen_date": "2026-07-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -13829,10 +13833,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 8,
+      "days_on_market": 12,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/8ee84a650c1452bdaa8b086982d52194-p_e.jpg"
@@ -14406,9 +14410,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 48,
+      "days_on_market": 49,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14433,9 +14437,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 21,
+      "days_on_market": 22,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14624,10 +14628,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 93,
+      "days_on_market": 103,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-22",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2da70f818b572ceb475a38e6d08ef9f1-p_e.jpg"
@@ -14777,9 +14781,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 92,
+      "days_on_market": 93,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -14845,6 +14849,33 @@
         "https://photos.zillowstatic.com/fp/2c4a81cabf06d0b55f943ad65bdf310d-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10264-Copparo-Pl-Las-Vegas-NV-89134/6911204_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "6909770",
+      "address": "10417 Longwood Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 419900,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "sqft": 1360,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/6c56300edbd2d9d6b7bed4c3cf31597e-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10417-Longwood-Dr-Las-Vegas-NV-89134/6909770_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -15100,9 +15131,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 27,
       "first_seen_date": "2026-12-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15307,9 +15338,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 53,
+      "days_on_market": 54,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15351,9 +15382,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 205,
+      "days_on_market": 206,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15577,9 +15608,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 139,
+      "days_on_market": 140,
       "first_seen_date": "2026-07-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15685,9 +15716,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 94,
+      "days_on_market": 95,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15771,9 +15802,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 130,
+      "days_on_market": 131,
       "first_seen_date": "2026-08-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -15837,7 +15868,7 @@
       "days_on_market": 8,
       "first_seen_date": "2026-12-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/097f54425800e4bf403ddeb22df82e0d-p_e.jpg"
@@ -15929,6 +15960,33 @@
         "https://photos.zillowstatic.com/fp/fa7de397634d3710a6f4c41f0cd327bc-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10308-Snyder-Ave-Las-Vegas-NV-89134/6910947_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "89793698",
+      "address": "11410 Belmont Lake Dr Unit 101, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "TOWNHOUSE",
+      "rent": 429000,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1967,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 70,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/8b8984e207c7bbbfafa88c2e89ad8b60-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11410-Belmont-Lake-Dr-UNIT-101-Las-Vegas-NV-89135/89793698_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -16259,9 +16317,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 11,
+      "days_on_market": 12,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -16343,7 +16401,7 @@
       "days_on_market": 0,
       "first_seen_date": "2026-12-31",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/ae4961b32034d1e16b4b077b2aedf054-p_e.jpg"
@@ -16963,9 +17021,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 63,
+      "days_on_market": 64,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17116,7 +17174,7 @@
       "days_on_market": 132,
       "first_seen_date": "2026-09-01",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/815c1f5285e1a24f984e9a46d36d0045-p_e.jpg"
@@ -17149,9 +17207,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 95,
+      "days_on_market": 96,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17459,7 +17517,7 @@
       "days_on_market": 0,
       "first_seen_date": "2026-12-31",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e95ceb8f3f946586048e7deec5f38a07-p_e.jpg"
@@ -17740,9 +17798,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 82,
+      "days_on_market": 83,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17934,9 +17992,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 38,
+      "days_on_market": 39,
       "first_seen_date": "2026-11-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -17961,9 +18019,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 41,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18123,9 +18181,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 8,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18167,9 +18225,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 119,
+      "days_on_market": 120,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18226,9 +18284,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 118,
+      "days_on_market": 119,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18310,9 +18368,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 35,
+      "days_on_market": 36,
       "first_seen_date": "2026-08-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18527,9 +18585,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 70,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -18761,9 +18819,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 51,
+      "days_on_market": 52,
       "first_seen_date": "2026-11-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19101,9 +19159,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 27,
+      "days_on_market": 28,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19219,9 +19277,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 111,
+      "days_on_market": 112,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19345,9 +19403,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 73,
+      "days_on_market": 74,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19582,9 +19640,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 316,
+      "days_on_market": 317,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19948,9 +20006,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 239,
+      "days_on_market": 240,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -19980,9 +20038,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 152,
+      "days_on_market": 153,
       "first_seen_date": "2026-08-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -20079,9 +20137,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 85,
+      "days_on_market": 86,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -20276,10 +20334,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 19,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-16",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3154c00b83dbb6862dcb50ab1b5b390a-p_e.jpg"
@@ -20419,7 +20477,7 @@
       "days_on_market": 14,
       "first_seen_date": "2026-12-19",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1ae7fcfad7e3cdf6e842c1a471294237-p_e.jpg"
@@ -20676,7 +20734,7 @@
       "days_on_market": 211,
       "first_seen_date": "2026-11-28",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a9e1fa464ece348a11fcc249259c3c5b-p_e.jpg"
@@ -20748,9 +20806,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 102,
+      "days_on_market": 103,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -20914,9 +20972,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 15,
       "first_seen_date": "2026-10-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21206,9 +21264,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 29,
+      "days_on_market": 30,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21242,9 +21300,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 33,
+      "days_on_market": 34,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21649,9 +21707,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 89,
+      "days_on_market": 90,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21725,9 +21783,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 116,
+      "days_on_market": 117,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21784,9 +21842,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 6,
+      "days_on_market": 7,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -21906,6 +21964,38 @@
         "https://maps.googleapis.com/maps/api/staticmap?mobile=false&sensor=true&maptype=satellite&size=575x242&zoom=17&center=36.15476989746094,-115.34314727783203&key=AIzaSyBWYJWCA8FNMQvSe_k3LKfDGJaEgdKwsco&signature=2yFJT3-rEMQ0oQLSQpWMxED_HnA="
       ],
       "listing_url": "https://www.zillow.com/homedetails/11420-Ogden-Mills-Dr-UNIT-101-Las-Vegas-NV-89135/126287557_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "68651070",
+      "address": "11837 Calle De Sol Dr, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 479900,
+      "rent_history": [
+        {
+          "date": "2026-08-22",
+          "rent": 499900
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1728,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 152,
+      "first_seen_date": "2026-08-07",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/135ecad2f4794f99dc368107e6628c32-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11837-Calle-De-Sol-Dr-Las-Vegas-NV-89138/68651070_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -22172,9 +22262,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 21,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22579,9 +22669,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -22908,10 +22998,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 51,
+      "days_on_market": 55,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2d555d844de5881b57fdaeef9c8b1d93-p_e.jpg"
@@ -22972,9 +23062,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 92,
+      "days_on_market": 93,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23119,7 +23209,7 @@
       "days_on_market": 265,
       "first_seen_date": "2026-12-28",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/550e6bd7b38017e17d3e7b39677a88ae-p_e.jpg"
@@ -23148,9 +23238,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 30,
+      "days_on_market": 31,
       "first_seen_date": "2026-12-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23223,9 +23313,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 22,
+      "days_on_market": 23,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23677,9 +23767,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23777,33 +23867,6 @@
         "https://photos.zillowstatic.com/fp/e1350a5c10ba5a1ffd4cf7c47fd9b388-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/11108-Desert-Dove-Ave-Las-Vegas-NV-89144/53364308_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "68651070",
-      "address": "11837 Calle De Sol Dr, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 499900,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1728,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 20,
-      "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-08-22",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/135ecad2f4794f99dc368107e6628c32-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/11837-Calle-De-Sol-Dr-Las-Vegas-NV-89138/68651070_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -23912,9 +23975,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 29,
+      "days_on_market": 30,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -23983,7 +24046,7 @@
       "days_on_market": 102,
       "first_seen_date": "2026-09-22",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/386a3aea00ee91ad50c1db4b3317a2e8-p_e.jpg"
@@ -24195,9 +24258,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -24225,7 +24288,7 @@
       "days_on_market": 58,
       "first_seen_date": "2026-12-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/bb1f2ffa15b4bbe6217a2590e80dc7c0-p_e.jpg"
@@ -24997,6 +25060,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "6965852",
+      "address": "904 Matagorda Ln, Las Vegas, NV 89128",
+      "zipcode": "89128",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 509600,
+      "rent_history": [],
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 2556,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/dc53c85d6dd59fce4eaffc7c11e7156a-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/904-Matagorda-Ln-Las-Vegas-NV-89128/6965852_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6972941",
       "address": "109 Celia Pl, Las Vegas, NV 89145",
       "zipcode": "89145",
@@ -25134,9 +25224,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26247,9 +26337,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 71,
+      "days_on_market": 72,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26279,9 +26369,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 91,
+      "days_on_market": 92,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -26798,9 +26888,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 8,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27298,7 +27388,7 @@
       "days_on_market": 152,
       "first_seen_date": "2026-09-19",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/66ec3f770d7b0fcbd7a5bdb97e940401-p_e.jpg"
@@ -27411,7 +27501,7 @@
       "days_on_market": 142,
       "first_seen_date": "2026-08-13",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e848969eaeb40cf8cc1aafa5dd4fa795-p_e.jpg"
@@ -27621,9 +27711,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 103,
+      "days_on_market": 104,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27653,9 +27743,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 75,
+      "days_on_market": 76,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27815,9 +27905,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 18,
+      "days_on_market": 19,
       "first_seen_date": "2026-12-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -27908,7 +27998,7 @@
       "days_on_market": 13,
       "first_seen_date": "2026-12-19",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/3ccd40cf300d1268ca39245b005e5ead-p_e.jpg"
@@ -28279,7 +28369,7 @@
       "days_on_market": 69,
       "first_seen_date": "2026-10-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c3ca58d26894b19c4007b2e2218069a4-p_e.jpg"
@@ -28937,7 +29027,7 @@
       "days_on_market": 15,
       "first_seen_date": "2026-12-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2c97739b2a78d88ef37f54dccd37ca49-p_e.jpg"
@@ -29020,9 +29110,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 86,
+      "days_on_market": 87,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29198,33 +29288,6 @@
       "source": "zillow"
     },
     {
-      "zpid": "6908035",
-      "address": "10216 Button Willow Dr, Las Vegas, NV 89134",
-      "zipcode": "89134",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 555000,
-      "rent_history": [],
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "sqft": 1713,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 8,
-      "first_seen_date": "2026-08-01",
-      "last_confirmed_date": "2026-08-07",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/aa5f02cf8844e757dcddb2b07bd365a2-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/10216-Button-Willow-Dr-Las-Vegas-NV-89134/6908035_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
       "zpid": "58628053",
       "address": "10505 Howling Coyote Ave, Las Vegas, NV 89135",
       "zipcode": "89135",
@@ -29282,7 +29345,7 @@
       "days_on_market": 78,
       "first_seen_date": "2026-10-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://maps.googleapis.com/maps/api/staticmap?mobile=false&sensor=true&maptype=satellite&size=575x242&zoom=17&center=36.1771125793457,-115.26680755615234&key=AIzaSyBWYJWCA8FNMQvSe_k3LKfDGJaEgdKwsco&signature=ptwWkftydJfxvAjf4492E5T8f8Q="
@@ -29315,9 +29378,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 106,
+      "days_on_market": 107,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29423,10 +29486,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 9,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/9ba4b653ff5dc744842089e9c9407ebf-p_e.jpg"
@@ -29668,9 +29731,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 37,
+      "days_on_market": 38,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29822,9 +29885,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 116,
+      "days_on_market": 117,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -29902,9 +29965,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 56,
+      "days_on_market": 57,
       "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -30069,6 +30132,50 @@
       "source": "zillow"
     },
     {
+      "zpid": "351906774",
+      "address": "11572 Desert Hollow Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 565000,
+      "rent_history": [
+        {
+          "date": "2026-12-11",
+          "rent": 585000
+        },
+        {
+          "date": "2026-10-28",
+          "rent": 600000
+        },
+        {
+          "date": "2026-10-16",
+          "rent": 375000
+        },
+        {
+          "date": "2026-07-28",
+          "rent": 685000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1652,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 173,
+      "first_seen_date": "2026-07-16",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/4332aa4f53a1583c1fbd7a2358eef456-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11572-Desert-Hollow-Ave-Las-Vegas-NV-89138/351906774_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "6938722",
       "address": "2912 Channel Bay Dr, Las Vegas, NV 89128",
       "zipcode": "89128",
@@ -30083,9 +30190,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 44,
+      "days_on_market": 45,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -30442,7 +30549,7 @@
       "days_on_market": 37,
       "first_seen_date": "2026-11-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1f53ceb6cbd31e07fb241c20b82570b9-p_e.jpg"
@@ -30619,9 +30726,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 139,
+      "days_on_market": 140,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -31176,7 +31283,7 @@
       "days_on_market": 21,
       "first_seen_date": "2026-12-11",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/f4556db89e67e92491b2a1ed7a72d907-p_e.jpg"
@@ -31205,55 +31312,15 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 134,
+      "days_on_market": 135,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a097c78175c0be69d5b125aebb70651e-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/10464-Calico-Pines-Ave-Summerlin-NV-89135/59435606_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "351906774",
-      "address": "11572 Desert Hollow Ave, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 585000,
-      "rent_history": [
-        {
-          "date": "2026-10-28",
-          "rent": 600000
-        },
-        {
-          "date": "2026-10-16",
-          "rent": 375000
-        },
-        {
-          "date": "2026-07-28",
-          "rent": 685000
-        }
-      ],
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "sqft": 1652,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 151,
-      "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-11",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/4332aa4f53a1583c1fbd7a2358eef456-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/11572-Desert-Hollow-Ave-Las-Vegas-NV-89138/351906774_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -31302,7 +31369,7 @@
       "days_on_market": 134,
       "first_seen_date": "2026-11-04",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/791a4c1a3d71d8e3921026c292c9eab1-p_e.jpg"
@@ -31366,10 +31433,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 51,
+      "days_on_market": 55,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/d7d89fcac3051607b1e0205f35c6595e-p_e.jpg"
@@ -31686,10 +31753,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 101,
+      "days_on_market": 105,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/f5fd679d5436d5b86bf242b3e3a7b009-p_e.jpg"
@@ -31758,9 +31825,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 64,
+      "days_on_market": 65,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -31821,9 +31888,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 27,
       "first_seen_date": "2026-12-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -31942,9 +32009,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 130,
+      "days_on_market": 131,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32349,6 +32416,33 @@
       "source": "zillow"
     },
     {
+      "zpid": "467248019",
+      "address": "1498 Great Snipe Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 599181,
+      "rent_history": [],
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 2055,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 9,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/494278578478b0b01516cd3e52aaf191-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/1498-Great-Snipe-Ave-Las-Vegas-NV-89138/467248019_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "464327867",
       "address": "71 Hornbeck Ln, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -32371,7 +32465,7 @@
       "days_on_market": 148,
       "first_seen_date": "2026-12-13",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b285ec768acbc2b265610df395e41ab6-p_e.jpg"
@@ -32407,7 +32501,7 @@
       "days_on_market": 68,
       "first_seen_date": "2026-10-25",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/6385e3c0817e72ae84c0fa767aa3d6b4-p_e.jpg"
@@ -32526,9 +32620,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 47,
+      "days_on_market": 48,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32607,9 +32701,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 4,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -32859,7 +32953,7 @@
       "days_on_market": 61,
       "first_seen_date": "2026-11-01",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c19f051a853c3c5c4781d9710e77e054-p_e.jpg"
@@ -33342,7 +33436,7 @@
       "days_on_market": 19,
       "first_seen_date": "2026-08-10",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/bc029f2d900e30358d1cfd4c57ebbe1c-p_e.jpg"
@@ -33398,9 +33492,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 130,
+      "days_on_market": 131,
       "first_seen_date": "2026-08-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -33425,9 +33519,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 4,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -33457,9 +33551,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 124,
+      "days_on_market": 125,
       "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -33574,9 +33668,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 172,
+      "days_on_market": 173,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -33876,9 +33970,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 107,
+      "days_on_market": 108,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34340,9 +34434,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 5,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34372,9 +34466,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 144,
+      "days_on_market": 145,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34722,7 +34816,7 @@
       "days_on_market": 146,
       "first_seen_date": "2026-08-10",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b1106efe54eb3af1344bb4d807b0b55b-p_e.jpg"
@@ -34861,9 +34955,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 43,
+      "days_on_market": 44,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34942,9 +35036,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -34974,9 +35068,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 54,
+      "days_on_market": 55,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -35139,7 +35233,7 @@
       "days_on_market": 208,
       "first_seen_date": "2026-12-31",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/13e5aa600eefceaf91ff7cf7ef1b3843-p_e.jpg"
@@ -35222,7 +35316,7 @@
       "days_on_market": 158,
       "first_seen_date": "2026-07-28",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/474eefdfb85142143d0731e20e305834-p_e.jpg"
@@ -35327,9 +35421,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 141,
+      "days_on_market": 142,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -35653,9 +35747,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 23,
+      "days_on_market": 24,
       "first_seen_date": "2026-12-11",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -35719,7 +35813,7 @@
       "days_on_market": 237,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b2d944bb3fb95f44440643507aa107f5-p_e.jpg"
@@ -36656,9 +36750,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 191,
+      "days_on_market": 192,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -36719,9 +36813,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 25,
+      "days_on_market": 26,
       "first_seen_date": "2026-07-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -37097,9 +37191,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 64,
+      "days_on_market": 65,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -37299,7 +37393,7 @@
       "days_on_market": 173,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/1fb9d90b95c8164a6e911dc666cda1ec-p_e.jpg"
@@ -37345,6 +37439,33 @@
         "https://photos.zillowstatic.com/fp/03093568897e6417cfd79aff9b51e4bf-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/2766-Grande-Valley-Dr-Las-Vegas-NV-89135/53373752_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "61351502",
+      "address": "5014 Rivedro St, Las Vegas, NV 89135",
+      "zipcode": "89135",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 675000,
+      "rent_history": [],
+      "bedrooms": 2,
+      "bathrooms": 3.0,
+      "sqft": 2084,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 9,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/603980db52f45853a5ef17d8ef15c96f-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/5014-Rivedro-St-Las-Vegas-NV-89135/61351502_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -37670,9 +37791,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 98,
+      "days_on_market": 99,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -38133,7 +38254,7 @@
       "days_on_market": 41,
       "first_seen_date": "2026-11-22",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e51cc9dd058217484c82403becd08a35-p_e.jpg"
@@ -38478,9 +38599,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 49,
+      "days_on_market": 50,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -38964,9 +39085,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 174,
+      "days_on_market": 175,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39350,6 +39471,38 @@
       "source": "zillow"
     },
     {
+      "zpid": "6908035",
+      "address": "10216 Button Willow Dr, Las Vegas, NV 89134",
+      "zipcode": "89134",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 720000,
+      "rent_history": [
+        {
+          "date": "2026-08-07",
+          "rent": 555000
+        }
+      ],
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1713,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-08-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/aa5f02cf8844e757dcddb2b07bd365a2-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/10216-Button-Willow-Dr-Las-Vegas-NV-89134/6908035_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "453872266",
       "address": "1532 Pacific Baza St, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -39460,9 +39613,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 27,
+      "days_on_market": 28,
       "first_seen_date": "2026-12-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39492,9 +39645,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 68,
+      "days_on_market": 69,
       "first_seen_date": "2026-09-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39519,9 +39672,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 4,
+      "days_on_market": 5,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -39862,7 +40015,7 @@
       "days_on_market": 102,
       "first_seen_date": "2026-09-28",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2059159fe0c0a24d759d12dbfa320d6f-p_e.jpg"
@@ -40213,9 +40366,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 76,
+      "days_on_market": 77,
       "first_seen_date": "2026-10-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40358,9 +40511,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 177,
+      "days_on_market": 178,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40589,9 +40742,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40829,9 +40982,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 217,
+      "days_on_market": 218,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -40996,9 +41149,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 75,
+      "days_on_market": 76,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41077,10 +41230,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 17,
+      "days_on_market": 27,
       "first_seen_date": "2026-12-07",
-      "last_confirmed_date": "2026-12-22",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/01ddf1a2471549216ef87becb4ac186f-p_e.jpg"
@@ -41402,9 +41555,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-10-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41524,9 +41677,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41605,9 +41758,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 20,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -41637,10 +41790,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 44,
+      "days_on_market": 57,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-19",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/122bed0cba988fafaaf2073134dd53ba-p_e.jpg"
@@ -41834,9 +41987,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 109,
+      "days_on_market": 110,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42123,15 +42276,42 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 120,
+      "days_on_market": 121,
       "first_seen_date": "2026-07-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/724cbaecc318ec3d5fbb4662a43612c9-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/12463-Island-Bells-Ave-Las-Vegas-NV-89138/337609218_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "2061764203",
+      "address": "11695 Gentle Birdsong Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 794810,
+      "rent_history": [],
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 2387,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 1,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/44f71d09fdd2ea8d373b2c8e0c594b74-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/11695-Gentle-Birdsong-Ave-Las-Vegas-NV-89138/2061764203_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -42177,9 +42357,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 2,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42213,10 +42393,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 66,
+      "days_on_market": 91,
       "first_seen_date": "2026-07-28",
-      "last_confirmed_date": "2026-12-07",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/50ed194eaa4c21221f3832a1f4b20d08-p_e.jpg"
@@ -42542,9 +42722,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 15,
       "first_seen_date": "2026-12-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42649,9 +42829,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 75,
+      "days_on_market": 76,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42681,9 +42861,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-12-02",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42721,9 +42901,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 7,
+      "days_on_market": 8,
       "first_seen_date": "2026-09-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -42911,9 +43091,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 8,
+      "days_on_market": 9,
       "first_seen_date": "2026-11-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -43466,9 +43646,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 0,
+      "days_on_market": 1,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44066,9 +44246,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 8,
+      "days_on_market": 9,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44269,9 +44449,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 21,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44367,7 +44547,7 @@
       "days_on_market": 81,
       "first_seen_date": "2026-10-13",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a5d924345c92a3d28cf234955351b027-p_e.jpg"
@@ -44508,9 +44688,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 101,
+      "days_on_market": 102,
       "first_seen_date": "2026-09-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -44729,9 +44909,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 118,
+      "days_on_market": 119,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45233,9 +45413,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45383,9 +45563,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 73,
+      "days_on_market": 74,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -45447,9 +45627,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 85,
+      "days_on_market": 86,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -46045,9 +46225,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 186,
+      "days_on_market": 187,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -46166,10 +46346,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 188,
+      "days_on_market": 195,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-25",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/082af3dcf5231e7e55390f0e290e04e0-p_e.jpg"
@@ -46412,7 +46592,7 @@
       "days_on_market": 4,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/22a2d09aaa8a6c0498f39da3916514af-p_e.jpg"
@@ -46490,9 +46670,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 9,
+      "days_on_market": 10,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -47137,9 +47317,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 6,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -47349,9 +47529,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 82,
+      "days_on_market": 83,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48018,9 +48198,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 40,
+      "days_on_market": 41,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48317,9 +48497,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 49,
+      "days_on_market": 50,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48347,7 +48527,7 @@
       "days_on_market": 54,
       "first_seen_date": "2026-11-07",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4afb139b5b507ac6d4f7d2ba79f5eac4-p_e.jpg"
@@ -48398,10 +48578,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 1,
       "first_seen_date": "2026-11-10",
-      "last_confirmed_date": "2026-12-07",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/f8aa6ae1ec79f03e63c0330129c36bc1-p_e.jpg"
@@ -48614,9 +48794,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -48800,10 +48980,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 36,
+      "days_on_market": 52,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-16",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/dfd426e0c7a61caba8f68987205f537b-p_e.jpg"
@@ -48962,9 +49142,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-08-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49061,9 +49241,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 55,
+      "days_on_market": 56,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49237,9 +49417,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 69,
+      "days_on_market": 70,
       "first_seen_date": "2026-10-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49381,9 +49561,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 15,
+      "days_on_market": 16,
       "first_seen_date": "2026-10-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49444,9 +49624,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49558,7 +49738,7 @@
       "days_on_market": 55,
       "first_seen_date": "2026-07-16",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/0616f5bf95b2a94fd2defcfe9619bfb5-p_e.jpg"
@@ -49695,9 +49875,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 43,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -49867,9 +50047,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 98,
+      "days_on_market": 99,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -50386,6 +50566,50 @@
       "source": "zillow"
     },
     {
+      "zpid": "6916285",
+      "address": "108 N Ring Dove Dr, Las Vegas, NV 89144",
+      "zipcode": "89144",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1199999,
+      "rent_history": [
+        {
+          "date": "2026-12-28",
+          "rent": 1224499
+        },
+        {
+          "date": "2026-11-19",
+          "rent": 1224999
+        },
+        {
+          "date": "2026-11-07",
+          "rent": 1244999
+        },
+        {
+          "date": "2026-10-01",
+          "rent": 1249999
+        }
+      ],
+      "bedrooms": 5,
+      "bathrooms": 5.0,
+      "sqft": 3460,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2026-09-19",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/b74d9f25fcbe10a46deb730fe56a6902-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/108-N-Ring-Dove-Dr-Las-Vegas-NV-89144/6916285_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
       "zpid": "463629613",
       "address": "1010 Golden Summit Ave, Las Vegas, NV 89138",
       "zipcode": "89138",
@@ -50454,9 +50678,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 12,
+      "days_on_market": 13,
       "first_seen_date": "2026-12-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -50490,46 +50714,6 @@
         "https://photos.zillowstatic.com/fp/e1f76dafc78061efa1c93882901459ab-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/4618-Atlantico-St-Las-Vegas-NV-89135/59436315_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "6916285",
-      "address": "108 N Ring Dove Dr, Las Vegas, NV 89144",
-      "zipcode": "89144",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1224499,
-      "rent_history": [
-        {
-          "date": "2026-11-19",
-          "rent": 1224999
-        },
-        {
-          "date": "2026-11-07",
-          "rent": 1244999
-        },
-        {
-          "date": "2026-10-01",
-          "rent": 1249999
-        }
-      ],
-      "bedrooms": 5,
-      "bathrooms": 5.0,
-      "sqft": 3460,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 53,
-      "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/b74d9f25fcbe10a46deb730fe56a6902-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/108-N-Ring-Dove-Dr-Las-Vegas-NV-89144/6916285_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -50678,9 +50862,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 1,
+      "days_on_market": 2,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -50886,9 +51070,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 20,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -51012,9 +51196,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 8,
+      "days_on_market": 9,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -51152,10 +51336,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 39,
+      "days_on_market": 43,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/afadd34e8b563240364a8dbf6014fc0d-p_e.jpg"
@@ -51507,9 +51691,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 29,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -51551,9 +51735,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 75,
+      "days_on_market": 76,
       "first_seen_date": "2026-10-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -51578,10 +51762,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 76,
+      "days_on_market": 92,
       "first_seen_date": "2026-10-01",
-      "last_confirmed_date": "2026-12-16",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/86bf9d9ad5a67f2d763340e215ca27d2-p_e.jpg"
@@ -51991,7 +52175,7 @@
       "days_on_market": 1,
       "first_seen_date": "2026-12-31",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4772919dc1eaff88b0d17e01b5b5af7e-p_e.jpg"
@@ -52145,10 +52329,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 68,
+      "days_on_market": 75,
       "first_seen_date": "2026-10-19",
-      "last_confirmed_date": "2026-12-25",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/330469ad573a5b2afd75d8607696ab4c-p_e.jpg"
@@ -52216,9 +52400,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 54,
+      "days_on_market": 55,
       "first_seen_date": "2026-08-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52275,9 +52459,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 164,
+      "days_on_market": 165,
       "first_seen_date": "2026-07-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52582,9 +52766,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 48,
+      "days_on_market": 49,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52813,9 +52997,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 98,
+      "days_on_market": 99,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52899,9 +53083,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 4,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -52947,9 +53131,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 127,
+      "days_on_market": 128,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53129,9 +53313,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 27,
+      "days_on_market": 28,
       "first_seen_date": "2026-12-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53188,10 +53372,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 44,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-16",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/24805660c8c961991e8b635354205e37-p_e.jpg"
@@ -53290,9 +53474,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 19,
+      "days_on_market": 20,
       "first_seen_date": "2026-08-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53447,9 +53631,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 14,
+      "days_on_market": 15,
       "first_seen_date": "2026-12-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53604,9 +53788,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 2,
+      "days_on_market": 3,
       "first_seen_date": "2026-12-31",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -53631,10 +53815,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 30,
+      "days_on_market": 55,
       "first_seen_date": "2026-11-07",
-      "last_confirmed_date": "2026-12-07",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/6ad4f6bb1d59d5df7381b23680bfce39-p_e.jpg"
@@ -53954,9 +54138,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 29,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -54221,9 +54405,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 21,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -54452,9 +54636,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 43,
+      "days_on_market": 44,
       "first_seen_date": "2026-07-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -54904,10 +55088,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 15,
+      "days_on_market": 22,
       "first_seen_date": "2026-12-11",
-      "last_confirmed_date": "2026-12-25",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/97a9af034ec5fe6abb3b15f2c234ac82-p_e.jpg"
@@ -55003,38 +55187,6 @@
         "https://photos.zillowstatic.com/fp/341769ae5890a978d886bc232ca7a563-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/3296-Rabbit-Brush-Ct-Las-Vegas-NV-89135/55108167_zpid/",
-      "description": "",
-      "source": "zillow"
-    },
-    {
-      "zpid": "243071475",
-      "address": "480 Bosco Di Fiore St, Las Vegas, NV 89138",
-      "zipcode": "89138",
-      "city": "Las Vegas",
-      "state": "NV",
-      "home_type": "HOUSE",
-      "rent": 1638888,
-      "rent_history": [
-        {
-          "date": "2026-08-19",
-          "rent": 1699999
-        }
-      ],
-      "bedrooms": 5,
-      "bathrooms": 7.0,
-      "sqft": 4065,
-      "has_ac": true,
-      "has_washer_dryer": true,
-      "cats_ok": true,
-      "days_on_market": 7,
-      "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-11-25",
-      "available": false,
-      "photo_count": 1,
-      "photos": [
-        "https://photos.zillowstatic.com/fp/e6133440d092f97ca738f30dab62ba27-p_e.jpg"
-      ],
-      "listing_url": "https://www.zillow.com/homedetails/480-Bosco-Di-Fiore-St-Las-Vegas-NV-89138/243071475_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -55183,10 +55335,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 122,
+      "days_on_market": 126,
       "first_seen_date": "2026-08-28",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e7bae7ee3db34309c993fb5e2834c771-p_e.jpg"
@@ -55210,9 +55362,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 21,
+      "days_on_market": 22,
       "first_seen_date": "2026-12-11",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -55242,10 +55394,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 115,
+      "days_on_market": 125,
       "first_seen_date": "2026-08-31",
-      "last_confirmed_date": "2026-12-22",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/fc1e1ff5ae9f267ea8f205f3d80352ef-p_e.jpg"
@@ -55850,9 +56002,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 62,
+      "days_on_market": 63,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56189,15 +56341,51 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 38,
+      "days_on_market": 39,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/e5603fc0e3bf43ee13241cc009c3f2cc-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/8908-Tavistock-Ct-Las-Vegas-NV-89134/6946742_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "243071475",
+      "address": "480 Bosco Di Fiore St, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1795333,
+      "rent_history": [
+        {
+          "date": "2026-11-25",
+          "rent": 1638888
+        },
+        {
+          "date": "2026-08-19",
+          "rent": 1699999
+        }
+      ],
+      "bedrooms": 5,
+      "bathrooms": 7.0,
+      "sqft": 4065,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 3,
+      "first_seen_date": "2026-08-13",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/e6133440d092f97ca738f30dab62ba27-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/480-Bosco-Di-Fiore-St-Las-Vegas-NV-89138/243071475_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -56408,10 +56596,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 26,
       "first_seen_date": "2026-09-01",
-      "last_confirmed_date": "2026-12-11",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/4a825882af1fe6d8f28f7fba76bc480a-p_e.jpg"
@@ -56471,9 +56659,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 5,
+      "days_on_market": 6,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56503,9 +56691,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 20,
+      "days_on_market": 21,
       "first_seen_date": "2026-10-07",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56539,9 +56727,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 77,
+      "days_on_market": 78,
       "first_seen_date": "2026-09-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -56724,9 +56912,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 2,
+      "days_on_market": 3,
       "first_seen_date": "2026-08-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57122,9 +57310,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-11-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -57527,8 +57715,8 @@
       "cats_ok": true,
       "days_on_market": 0,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-08-04",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/25bccdb1642883bbbc25731043100560-p_e.jpg"
@@ -57578,6 +57766,33 @@
         "https://photos.zillowstatic.com/fp/d0958ba953bbbcb22c7e5dd4843b33e3-p_e.jpg"
       ],
       "listing_url": "https://www.zillow.com/homedetails/1821-Corta-Bella-Dr-Las-Vegas-NV-89134/6946660_zpid/",
+      "description": "",
+      "source": "zillow"
+    },
+    {
+      "zpid": "2072324924",
+      "address": "12155 Sage Thunder Ave, Las Vegas, NV 89138",
+      "zipcode": "89138",
+      "city": "Las Vegas",
+      "state": "NV",
+      "home_type": "HOUSE",
+      "rent": 1999999,
+      "rent_history": [],
+      "bedrooms": 6,
+      "bathrooms": 5.0,
+      "sqft": 4273,
+      "has_ac": true,
+      "has_washer_dryer": true,
+      "cats_ok": true,
+      "days_on_market": 0,
+      "first_seen_date": "2027-01-01",
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
+      "photo_count": 1,
+      "photos": [
+        "https://photos.zillowstatic.com/fp/bb6e67005078c7c56dc5331ce75c7064-p_e.jpg"
+      ],
+      "listing_url": "https://www.zillow.com/homedetails/12155-Sage-Thunder-Ave-Las-Vegas-NV-89138/2072324924_zpid/",
       "description": "",
       "source": "zillow"
     },
@@ -58359,10 +58574,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 87,
+      "days_on_market": 91,
       "first_seen_date": "2026-08-13",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/26de714d71c8e4fe9e5021ec3ec8a35f-p_e.jpg"
@@ -59044,10 +59259,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 24,
+      "days_on_market": 48,
       "first_seen_date": "2026-11-16",
-      "last_confirmed_date": "2026-12-07",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/b1ba3d1378e2b1a5dae0a610a33f59c7-p_e.jpg"
@@ -59215,10 +59430,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 59,
+      "days_on_market": 69,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-22",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/a27ccba53a467098efcdf8a174f805d8-p_e.jpg"
@@ -59363,9 +59578,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 3,
+      "days_on_market": 4,
       "first_seen_date": "2026-12-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -59803,7 +60018,7 @@
       "days_on_market": 27,
       "first_seen_date": "2026-09-04",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/26fbe4a3e0e4595a7a7934e0e158aafa-p_e.jpg"
@@ -60057,9 +60272,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 64,
+      "days_on_market": 65,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -60514,9 +60729,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 41,
+      "days_on_market": 42,
       "first_seen_date": "2026-09-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -61057,9 +61272,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 26,
+      "days_on_market": 27,
       "first_seen_date": "2026-07-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -61089,9 +61304,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 29,
+      "days_on_market": 30,
       "first_seen_date": "2026-09-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -61202,9 +61417,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 82,
+      "days_on_market": 83,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -61428,10 +61643,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 28,
+      "days_on_market": 32,
       "first_seen_date": "2026-09-04",
-      "last_confirmed_date": "2026-12-28",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/aa7af197219b0b034f775f5b796799b7-p_e.jpg"
@@ -62043,7 +62258,7 @@
       "days_on_market": 87,
       "first_seen_date": "2026-10-07",
       "last_confirmed_date": "2026-12-31",
-      "available": true,
+      "available": false,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/5d54abef77204946c6aa3774300794a6-p_e.jpg"
@@ -62202,9 +62417,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 43,
+      "days_on_market": 44,
       "first_seen_date": "2026-08-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -62860,9 +63075,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 18,
+      "days_on_market": 19,
       "first_seen_date": "2026-12-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -62887,9 +63102,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 51,
+      "days_on_market": 52,
       "first_seen_date": "2026-11-13",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -62951,9 +63166,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 55,
+      "days_on_market": 56,
       "first_seen_date": "2026-10-10",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -63091,9 +63306,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 6,
+      "days_on_market": 7,
       "first_seen_date": "2026-12-25",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -63403,9 +63618,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 48,
+      "days_on_market": 49,
       "first_seen_date": "2026-10-28",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -63493,10 +63708,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 107,
+      "days_on_market": 114,
       "first_seen_date": "2026-09-13",
-      "last_confirmed_date": "2026-12-25",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/c4af18a5766ff39b308f0afc433f9f09-p_e.jpg"
@@ -64021,9 +64236,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 42,
+      "days_on_market": 43,
       "first_seen_date": "2026-11-19",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -64080,9 +64295,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 46,
+      "days_on_market": 47,
       "first_seen_date": "2026-10-22",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -64238,10 +64453,10 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 83,
+      "days_on_market": 90,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-25",
-      "available": false,
+      "last_confirmed_date": "2027-01-01",
+      "available": true,
       "photo_count": 1,
       "photos": [
         "https://photos.zillowstatic.com/fp/2b2e04c91f4b7bff43a3aaf1cd439ae2-p_e.jpg"
@@ -64361,9 +64576,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 50,
+      "days_on_market": 51,
       "first_seen_date": "2026-08-04",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -64420,9 +64635,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 86,
+      "days_on_market": 87,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -64447,9 +64662,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 323,
+      "days_on_market": 324,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
@@ -64474,9 +64689,9 @@
       "has_ac": true,
       "has_washer_dryer": true,
       "cats_ok": true,
-      "days_on_market": 296,
+      "days_on_market": 297,
       "first_seen_date": "2026-07-16",
-      "last_confirmed_date": "2026-12-31",
+      "last_confirmed_date": "2027-01-01",
       "available": true,
       "photo_count": 1,
       "photos": [
